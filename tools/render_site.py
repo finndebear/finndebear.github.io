@@ -82,8 +82,9 @@ def render_layouts(root):
             v["runtime"] = ''
             if kind != "guide":
                 data = runtime_copy(lang)
+                summary = translated["translations"].get(lang)
                 data["translation"] = dict(tag=translated["tag"], bodySha256=translated["bodySha256"],
-                                           notes=translated["translations"][lang]) if translation_matches and lang not in ("en", "ru") else None
+                                           notes=summary) if translation_matches and summary else None
                 v["runtime"] = '<script id="release-copy" type="application/json">' + json.dumps(data, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n<script src="' + v["assets"] + '/site.js" defer></script>'
             v["body"] = templates[kind].substitute(v)
             outputs[root / ("stplayer/" + language_path(lang) + suffix + "index.html")] = templates["base"].substitute(v)
@@ -149,11 +150,13 @@ def replace_region(source, name, content):
 
 def language_notes(release, lang):
     lines = (release.get("body") or "").splitlines()
-    if lang not in ("en", "ru"):
-        translated = json.loads((ROOT / "stplayer/assets/release-translations.json").read_text())
+    translated = json.loads((ROOT / "stplayer/assets/release-translations.json").read_text())
+    summary = translated["translations"].get(lang)
+    if summary and release["tag_name"] == translated["tag"]:
         digest = hashlib.sha256((release.get("body") or "").encode()).hexdigest()
-        if release["tag_name"] == translated["tag"] and digest == translated["bodySha256"]:
-            return [LOCALES[lang]["translatedSummary"]] + ["- " + note for note in translated["translations"][lang]]
+        if digest == translated["bodySha256"]:
+            return [LOCALES[lang]["translatedSummary"]] + ["- " + note for note in summary]
+    if lang not in ("en", "ru"):
         return [COPY[lang]["missing_translation"]]
     languages = {"en": "english", "ru": "русский"}
     sections = [(i, match.group(1).lower()) for i, line in enumerate(lines)

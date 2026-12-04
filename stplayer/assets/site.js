@@ -42,9 +42,9 @@
   }
 
   function releaseNotes(body, translationMatches) {
-    let lines = language !== 'en' && language !== 'ru'
-      ? (translationMatches ? [copy.summary, ...copy.translation.notes.map(note => `- ${note}`)] : [copy.missing])
-      : (body || '').split(/\r?\n/);
+    let lines = translationMatches
+      ? [copy.summary, ...copy.translation.notes.map(note => `- ${note}`)]
+      : (language === 'en' || language === 'ru' ? (body || '').split(/\r?\n/) : [copy.missing]);
     const sections = lines.flatMap((line, index) => {
       const match = /^##\s+(English|Русский)\s*$/i.exec(line);
       return match ? [{ index, language: match[1].toLowerCase() }] : [];
@@ -133,7 +133,7 @@
     .then(async release => {
       const assets = releaseAssets(release);
       let translationMatches = false;
-      if (language !== 'en' && language !== 'ru' && release.tag_name === copy.translation?.tag) {
+      if (release.tag_name === copy.translation?.tag) {
         const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(release.body || ''));
         const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
         translationMatches = hex === copy.translation.bodySha256;

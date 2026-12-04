@@ -247,13 +247,17 @@ class LatestReleaseBrowserTest(unittest.TestCase):
         current = json.loads((ROOT / 'stplayer/assets/latest-release.json').read_text())
         locales = json.loads((ROOT / 'stplayer/assets/locales.json').read_text())
         translated = json.loads((ROOT / 'stplayer/assets/release-translations.json').read_text())['translations']
-        for language in set(locales) - {'en', 'ru'}:
+        for language in locales:
             for altered in (False, True):
                 with self.subTest(language=language, altered=altered):
                     release = dict(current, body=current['body'] + (' edited' if altered else ''))
-                    page = self.open('/stplayer/' + language + '/latest/', release=release)
+                    prefix = '/stplayer/' + ('' if language == 'en' else language + '/')
+                    page = self.open(prefix + 'latest/', release=release)
                     notes = page.locator('#release-notes')
-                    if altered:
+                    if altered and language in ('en', 'ru'):
+                        self.assertNotIn(locales[language]['translatedSummary'], notes.text_content())
+                        self.assertGreater(notes.locator('li').count(), 0)
+                    elif altered:
                         self.assertIn(locales[language]['missingNotes'], notes.text_content())
                         self.assertEqual(0, notes.locator('li').count())
                     else:

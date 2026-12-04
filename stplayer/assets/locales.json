@@ -89,7 +89,7 @@
     "backupBody": "Use Settings → Backup & restore → Back up. The backup contains library data, not audio files. Install updates over the existing app to keep its data.",
     "notesTitle": "Release notes",
     "notesLabel": "What’s new",
-    "translatedSummary": "Translated summary; the original notes are on GitHub.",
+    "translatedSummary": "Release highlights. Full notes on GitHub.",
     "stable": "Latest stable release",
     "flag": "🇬🇧"
   },
@@ -183,7 +183,7 @@
     "backupBody": "Используйте «Настройки → Резервное копирование и восстановление → Создать копию». Копия содержит данные библиотеки, а не аудиофайлы. Устанавливайте обновления поверх приложения, чтобы сохранить его данные.",
     "notesTitle": "Заметки релиза",
     "notesLabel": "Что нового",
-    "translatedSummary": "Перевод краткого описания; оригинал заметок доступен на GitHub.",
+    "translatedSummary": "Кратко об изменениях. Полные заметки на GitHub.",
     "stable": "Последний стабильный релиз",
     "flag": "🇷🇺"
   },

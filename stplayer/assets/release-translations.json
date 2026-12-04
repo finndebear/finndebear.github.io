@@ -1,86 +1,102 @@
 {
-  "tag": "0.1.101",
-  "bodySha256": "6b2930c643abfb2a60afd6cc45d2b8c1191619352f27e1f0168a22fe33e4a2ee",
+  "tag": "0.1.102",
+  "bodySha256": "2abdc66eb97bdb0c9d21df121ae8cbfd55ab537f54c243466e2398efcca9029e",
   "translations": {
     "de": [
-      "Synchronisierung und Sicherungen bewahren beide Ausgaben, wenn sich zwei Kopien eines Buchs nicht sicher zuordnen lassen. Lesezeichen und Hörposition bleiben erhalten. Andere Bücher werden weiter synchronisiert.",
-      "Ausstehende Änderungen können nach einer unterbrochenen Übertragung erneut gesendet werden. Ein Gerät mit einer vollständigen Bibliothek kann eine unvollständige Serverkopie ergänzen.",
-      "Lange Hörbücher werden zuverlässiger im gespeicherten Kapitel fortgesetzt. Wer die Buchseite während der Vorbereitung verlässt, bricht den Wiedergabestart ab.",
-      "Mehr Onlinebücher bieten Hörproben. In betroffenen Katalogen werden auch Kapitel ohne Laufzeit angezeigt.",
-      "Buchdetails, Untertitel und Bedienelemente des Miniplayers bleiben bei großer Schrift lesbar. Lange Titel in der Suche können zwei Zeilen belegen.",
-      "Sicherungen mit nicht eindeutig zugeordneten Buchkopien lassen sich ab STPlayer 0.1.101 wiederherstellen."
+      "Einige Online-Hörbücher starten schneller, auch in Android Auto.",
+      "Weitere Seiten im Katalog und in der Autorensuche lassen sich wieder laden. Einige Bücher werden zuverlässiger heruntergeladen.",
+      "Auf dem Telefon und in Android Auto stehen die Sortieroptionen des jeweiligen Katalogs zur Verfügung.",
+      "Android Auto behält bereits gefundene Ergebnisse, wenn eine Quelle nicht rechtzeitig antwortet.",
+      "Der Miniplayer stellt fehlende Cover lokaler Bücher wieder her.",
+      "Fertig heruntergeladene Bücher bleiben offline verfügbar, wenn ein anderer Download unterbrochen wird."
+    ],
+    "en": [
+      "Some online audiobooks start sooner, including in Android Auto.",
+      "Fixed paging in catalogue and author search results. Some books now download more reliably.",
+      "Sort options match each catalogue on the phone and in Android Auto.",
+      "Android Auto keeps search results when one source times out.",
+      "The mini-player recovers missing covers for local books.",
+      "Completed books stay available offline after another download is interrupted."
     ],
     "es": [
-      "La sincronización y las copias de seguridad conservan ambas ediciones cuando dos copias del mismo libro no se pueden identificar con certeza. Cada una mantiene sus marcadores y su posición de escucha. Los demás libros se siguen sincronizando.",
-      "Los cambios pendientes se pueden enviar tras una interrupción. Un dispositivo con la biblioteca completa puede reparar una copia incompleta del servidor.",
-      "Los audiolibros largos se reanudan con más fiabilidad en el capítulo guardado. Si sales de la ficha del libro mientras se prepara el audio, se cancela el inicio.",
-      "Hay muestras de audio en más libros en línea. En los catálogos afectados también aparecen los capítulos de duración desconocida.",
-      "Con letra grande se leen mejor los datos del libro, los subtítulos de la barra superior y los controles del minirreproductor. Los títulos largos pueden ocupar dos líneas en la búsqueda.",
-      "Las copias de seguridad con dos versiones de un mismo libro en conflicto requieren STPlayer 0.1.101 o posterior."
+      "Algunos audiolibros en línea empiezan a reproducirse antes, también en Android Auto.",
+      "Se ha corregido la carga de más páginas del catálogo y de las búsquedas por autor. Algunos libros se descargan con mayor fiabilidad.",
+      "El teléfono y Android Auto muestran las opciones de ordenación de cada catálogo.",
+      "Android Auto conserva los resultados recibidos si una fuente no responde a tiempo.",
+      "El minirreproductor recupera las portadas que faltan en los libros locales.",
+      "Los libros descargados siguen disponibles sin conexión si se interrumpe otra descarga."
     ],
     "fi": [
-      "Synkronointi ja varmuuskopiot säilyttävät molemmat painokset, jos saman kirjan kahta kopiota ei voida varmasti tunnistaa samaksi painokseksi. Kummankin kirjanmerkit ja kuuntelukohta säilyvät, ja muut kirjat synkronoituvat edelleen.",
-      "Keskeneräisen lähetyksen muutokset voidaan lähettää uudelleen. Laite, jolla on koko kirjasto, voi korjata palvelimen puutteellisen kopion.",
-      "Pitkien äänikirjojen toisto jatkuu varmemmin tallennetusta luvusta. Kirjan sivulta poistuminen peruuttaa vielä valmisteilla olevan toiston.",
-      "Useammasta verkkokirjasta on kuunneltavissa näyte. Osassa luetteloista näytetään myös luvut, joiden kestoa ei tiedetä.",
-      "Kirjan tiedot, yläpalkin alaotsikot ja minisoittimen säätimet näkyvät paremmin suurella tekstikoolla. Pitkät hakutulosten otsikot voivat jakautua kahdelle riville.",
-      "Varmuuskopio, jossa on keskenään ristiriitaisia kirjakopioita, edellyttää STPlayerin versiota 0.1.101 tai uudempaa."
+      "Joidenkin verkkoäänikirjojen toisto alkaa nopeammin myös Android Autossa.",
+      "Luettelon ja tekijähaun seuraavat sivut latautuvat jälleen. Joidenkin kirjojen lataus toimii varmemmin.",
+      "Puhelin ja Android Auto näyttävät kunkin luettelon tukemat lajittelutavat.",
+      "Android Auto säilyttää jo saadut hakutulokset, vaikka jokin lähde ei vastaisi ajoissa.",
+      "Minisoitin palauttaa paikallisten kirjojen puuttuvia kansikuvia.",
+      "Ladatut kirjat säilyvät käytettävissä ilman verkkoyhteyttä, jos toinen lataus keskeytyy."
     ],
     "fr": [
-      "La synchronisation et les sauvegardes conservent les deux éditions lorsque deux copies d’un livre ne peuvent pas être rapprochées avec certitude. Chacune garde ses signets et sa position d’écoute. Les autres livres continuent de se synchroniser.",
-      "Les modifications en attente peuvent être renvoyées après une interruption. Un appareil qui possède la bibliothèque complète peut réparer une copie incomplète sur le serveur.",
-      "Les livres audio longs reprennent plus sûrement au chapitre enregistré. Quitter la fiche du livre pendant la préparation annule le démarrage de la lecture.",
-      "Davantage de livres en ligne proposent un extrait audio. Dans les catalogues concernés, les chapitres de durée inconnue s’affichent aussi.",
-      "En gros caractères, la fiche du livre, les sous-titres de la barre supérieure et les commandes du mini-lecteur restent lisibles. Les titres longs peuvent occuper deux lignes dans les résultats.",
-      "La restauration d’une sauvegarde contenant des versions en conflit d’un même livre nécessite STPlayer 0.1.101 ou une version ultérieure."
+      "Certains livres audio en ligne démarrent plus vite, y compris dans Android Auto.",
+      "Les pages suivantes des catalogues et des résultats de recherche par auteur se chargent à nouveau. Certains livres se téléchargent plus facilement.",
+      "Sur le téléphone et dans Android Auto, les options de tri correspondent au catalogue ouvert.",
+      "Android Auto conserve les résultats déjà reçus si une source tarde à répondre.",
+      "Le mini-lecteur rétablit les couvertures manquantes des livres locaux.",
+      "Les livres déjà téléchargés restent accessibles hors ligne si un autre téléchargement est interrompu."
     ],
     "ja": [
-      "同じ本の2つのコピーが同じ版だと確認できない場合、同期とバックアップでは両方の版を保持します。それぞれのしおりと再生位置が保持され、ほかの本の同期も続きます。",
-      "送信が中断されても保留中の変更を再送できます。ライブラリの完全なコピーがある端末から、サーバー上の不完全なコピーを修復できます。",
-      "長いオーディオブックは保存した章からより確実に再開します。再生準備中に本のページを離れると、再生の開始が取り消されます。",
-      "試聴できるオンライン書籍が増えました。一部のカタログでは再生時間が不明な章も表示されます。",
-      "文字サイズを大きくしても、本の詳細、上部バーのサブタイトル、ミニプレーヤーの操作ボタンが読みやすくなりました。検索結果の長いタイトルは2行に折り返せます。",
-      "同じ本の競合するコピーを含むバックアップを復元するには、STPlayer 0.1.101以降が必要です。"
+      "一部のオンラインオーディオブックの再生開始が早くなりました。Android Autoでも改善されています。",
+      "カタログと著者検索で次のページを読み込めるように修正しました。一部の本をより安定してダウンロードできます。",
+      "スマートフォンとAndroid Autoで、カタログごとに利用できる並べ替え方法が表示されます。",
+      "Android Autoでは、応答が遅い提供元があっても、取得済みの検索結果が表示されます。",
+      "ミニプレーヤーでローカルの本の表紙が復元されます。",
+      "別のダウンロードが中断されても、ダウンロード済みの本はオフラインで聴けます。"
     ],
     "nl": [
-      "Synchronisatie en back-ups bewaren beide edities als twee exemplaren van hetzelfde boek niet met zekerheid overeenkomen. Elk behoudt zijn bladwijzers en luisterpositie. Andere boeken blijven synchroniseren.",
-      "Wijzigingen die nog niet zijn verzonden, kunnen na een onderbreking alsnog worden verstuurd. Een apparaat met de volledige bibliotheek kan een onvolledige serverkopie herstellen.",
-      "Lange luisterboeken worden betrouwbaarder hervat in het opgeslagen hoofdstuk. Wie de boekpagina verlaat voordat de audio klaar is, annuleert het starten van de weergave.",
-      "Meer online boeken bieden luisterfragmenten. In de betrokken catalogi worden ook hoofdstukken met een onbekende duur getoond.",
-      "Boekdetails, ondertitels in de bovenste balk en bediening van de minispeler blijven leesbaar bij grote tekst. Lange titels in zoekresultaten kunnen twee regels beslaan.",
-      "Voor herstel van back-ups met conflicterende kopieën van een boek is STPlayer 0.1.101 of nieuwer vereist."
+      "Sommige online luisterboeken starten sneller, ook in Android Auto.",
+      "Volgende pagina’s van de catalogus en van zoekresultaten op auteur worden weer geladen. Sommige boeken worden betrouwbaarder gedownload.",
+      "Op de telefoon en in Android Auto zijn de sorteeropties van de gekozen catalogus beschikbaar.",
+      "Android Auto behoudt resultaten die al zijn binnengekomen wanneer een bron niet op tijd reageert.",
+      "De minispeler herstelt ontbrekende omslagen van lokale boeken.",
+      "Gedownloade boeken blijven offline beschikbaar als een andere download wordt onderbroken."
     ],
     "pt": [
-      "A sincronização e as cópias de segurança preservam ambas as edições quando não é possível confirmar que duas cópias do mesmo livro correspondem à mesma edição. Cada uma conserva os marcadores e a posição de escuta. Os restantes livros continuam a sincronizar.",
-      "As alterações pendentes podem ser enviadas após uma interrupção. Um dispositivo com a biblioteca completa pode reparar uma cópia incompleta no servidor.",
-      "Os audiolivros longos retomam com maior fiabilidade no capítulo guardado. Sair da página do livro enquanto o áudio está a ser preparado cancela o início da reprodução.",
-      "Há excertos disponíveis em mais livros online. Nos catálogos afetados, também aparecem capítulos de duração desconhecida.",
-      "Com letra grande, os detalhes do livro, os subtítulos da barra superior e os controlos do minileitor mantêm-se legíveis. Os títulos longos na pesquisa podem ocupar duas linhas.",
-      "O restauro de cópias de segurança com versões em conflito do mesmo livro requer o STPlayer 0.1.101 ou posterior."
+      "Alguns audiolivros online começam a tocar mais depressa, também no Android Auto.",
+      "Foi corrigido o carregamento de mais páginas do catálogo e da pesquisa por autor. A transferência de alguns livros é mais fiável.",
+      "O telemóvel e o Android Auto mostram as opções de ordenação disponíveis em cada catálogo.",
+      "O Android Auto mantém os resultados já recebidos quando uma fonte não responde a tempo.",
+      "O minileitor recupera as capas em falta dos livros locais.",
+      "Os livros já transferidos continuam disponíveis offline quando outra transferência é interrompida."
+    ],
+    "ru": [
+      "Некоторые онлайн-аудиокниги запускаются быстрее, в том числе в Android Auto.",
+      "Исправили подгрузку страниц каталога и поиска по автору. Некоторые книги теперь скачиваются надёжнее.",
+      "На телефоне и в Android Auto доступны сортировки каждого каталога.",
+      "Android Auto сохраняет результаты поиска, если один из источников не ответил.",
+      "Мини-плеер восстанавливает обложки локальных книг.",
+      "Скачанные книги доступны без интернета после прерывания другой загрузки."
     ],
     "sv": [
-      "Synkronisering och säkerhetskopiering bevarar båda utgåvorna om två exemplar av samma bok inte säkert kan paras ihop. Bokmärken och lyssningsposition sparas för varje utgåva. Övriga böcker fortsätter att synkroniseras.",
-      "Ändringar som väntar på att skickas kan överföras efter ett avbrott. En enhet med hela biblioteket kan reparera en ofullständig serverkopia.",
-      "Långa ljudböcker fortsätter oftare i rätt kapitel. Om du lämnar boksidan medan uppspelningen förbereds avbryts starten.",
-      "Fler böcker på nätet har provlyssning. I berörda kataloger visas även kapitel med okänd längd.",
-      "Bokdetaljer, underrubriker och minispelarens knappar är lättare att läsa med stor text. Långa titlar i sökresultaten kan visas på två rader.",
-      "Säkerhetskopior med motstridiga kopior av en bok kräver STPlayer 0.1.101 eller senare vid återställning."
+      "Vissa ljudböcker på nätet startar snabbare, även i Android Auto.",
+      "Det går att läsa in fler sidor i katalogen och i sökresultat efter författare igen. Vissa böcker laddas ned mer tillförlitligt.",
+      "Telefonen och Android Auto visar de sorteringsalternativ som respektive katalog har stöd för.",
+      "Android Auto behåller redan hämtade sökresultat när en källa inte svarar i tid.",
+      "Minispelaren återställer saknade omslag för lokala böcker.",
+      "Färdiga nedladdningar förblir tillgängliga offline om en annan nedladdning avbryts."
     ],
     "tr": [
-      "Aynı kitabın iki kopyası güvenle eşleştirilemiyorsa eşitleme ve yedekleme her iki baskıyı da korur. Her baskının yer işaretleri ve dinleme konumu ayrı kalır. Diğer kitaplar eşitlenmeye devam eder.",
-      "Kesinti sonrasında bekleyen değişiklikler yeniden gönderilebilir. Kitaplığın tam kopyasına sahip bir cihaz sunucudaki eksik kopyayı onarabilir.",
-      "Uzun sesli kitaplar kayıtlı bölümden daha güvenilir biçimde devam eder. Ses hazırlanırken kitap sayfasından ayrılmak oynatmayı başlatma işlemini iptal eder.",
-      "Daha fazla çevrimiçi kitap için sesli örnekler var. İlgili kataloglarda süresi bilinmeyen bölümler de görüntülenir.",
-      "Büyük yazı boyutunda kitap ayrıntıları, üst çubuğun alt başlıkları ve mini oynatıcı düğmeleri okunabilir kalır. Uzun arama sonucu başlıkları iki satıra yayılabilir.",
-      "Aynı kitabın çakışan kopyalarını içeren yedekleri geri yüklemek için STPlayer 0.1.101 veya üzeri gerekir."
+      "Bazı çevrimiçi sesli kitaplar Android Auto’da da daha hızlı çalmaya başlar.",
+      "Katalog ve yazar aramasında sonraki sayfaların yüklenmesi düzeltildi. Bazı kitaplar artık daha güvenilir biçimde indiriliyor.",
+      "Telefonda ve Android Auto’da her kataloğun desteklediği sıralama seçenekleri gösteriliyor.",
+      "Bir kaynak zamanında yanıt vermezse Android Auto önceden gelen arama sonuçlarını koruyor.",
+      "Mini oynatıcı yerel kitapların eksik kapaklarını geri getiriyor.",
+      "Başka bir indirme kesilse bile önceden indirilen kitaplar çevrimdışı kullanılabiliyor."
     ],
     "zh": [
-      "无法确认同一本书的两份副本属于同一版本时，同步和备份会保留两个版本及各自的书签和收听进度，其他书籍仍可继续同步。",
-      "上传中断后，可以重新发送尚未同步的更改。拥有完整书库的设备可以修复服务器上的不完整副本。",
-      "较长的有声书可以更可靠地从已保存的章节继续播放。在准备播放时离开书籍页面会取消启动。",
-      "更多在线书籍提供试听。部分书库中，即使章节时长未知，也会显示该章节。",
-      "使用大字号时，书籍详情、顶部栏副标题和迷你播放器按钮仍清晰可读。搜索结果中的长书名可以显示为两行。",
-      "还原包含同一本书冲突副本的备份需要 STPlayer 0.1.101 或更高版本。"
+      "部分在线有声书可以更快开始播放，Android Auto 中也有改善。",
+      "修复了目录和按作者搜索时无法加载后续页面的问题。部分书籍的下载也更稳定。",
+      "手机和 Android Auto 会显示各目录支持的排序选项。",
+      "某个来源未能及时响应时，Android Auto 仍会保留已获取的搜索结果。",
+      "迷你播放器可以恢复本地书籍缺失的封面。",
+      "其他下载中断后，已下载的书籍仍可离线收听。"
     ]
   }
 }

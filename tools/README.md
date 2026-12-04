@@ -36,12 +36,12 @@ limit. It rejects drafts, prereleases, foreign asset URLs and invalid sizes.
 Stable `stplayer.apk` / `stplayer.zip` aliases are preferred without duplicate
 cards. Static downloads and notes remain usable without JavaScript or the API.
 
-English and Russian release notes come from the release body. Translated summaries
-for the other ten languages live in `stplayer/assets/release-translations.json`.
-They are bound to the release tag and SHA-256 of the exact UTF-8 release body;
-changing either shows a localized missing-translation message, never stale notes.
-Update the summaries and digest when publishing another release. Full original
-notes are linked on GitHub. Untrusted release text is rendered as text.
+Localized website summaries live in `stplayer/assets/release-translations.json`.
+They are bound to the release tag and SHA-256 of the exact UTF-8 release body.
+Without a matching summary, English and Russian use the release body and other
+languages show a localized missing-translation message. Update the summaries and
+digest when publishing another release. Full original notes are linked on GitHub.
+Untrusted release text is rendered as text.
 
 The hero uses the app icon and decorative sound waves. The icon is served as a
 smaller WebP; the original PNG remains available for external links and social
