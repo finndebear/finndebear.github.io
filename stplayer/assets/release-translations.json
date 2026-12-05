@@ -1,102 +1,66 @@
 {
-  "tag": "0.1.102",
-  "bodySha256": "2abdc66eb97bdb0c9d21df121ae8cbfd55ab537f54c243466e2398efcca9029e",
+  "tag": "0.1.103",
+  "bodySha256": "9d2d148f3b7dd5ef0a8964064c5a317217911ffa679454180e3522ccf3b13d26",
   "translations": {
     "de": [
-      "Einige Online-Hörbücher starten schneller, auch in Android Auto.",
-      "Weitere Seiten im Katalog und in der Autorensuche lassen sich wieder laden. Einige Bücher werden zuverlässiger heruntergeladen.",
-      "Auf dem Telefon und in Android Auto stehen die Sortieroptionen des jeweiligen Katalogs zur Verfügung.",
-      "Android Auto behält bereits gefundene Ergebnisse, wenn eine Quelle nicht rechtzeitig antwortet.",
-      "Der Miniplayer stellt fehlende Cover lokaler Bücher wieder her.",
-      "Fertig heruntergeladene Bücher bleiben offline verfügbar, wenn ein anderer Download unterbrochen wird."
+      "Fehlende Hörbücher erscheinen wieder im Katalog und in den Suchergebnissen.",
+      "Die Karten zeigen, soweit verfügbar, das Cover, den Autor, den Sprecher und die Laufzeit.",
+      "Aufrufe sowie positive und negative Bewertungen werden angezeigt, sofern der Katalog diese Angaben liefert."
     ],
     "en": [
-      "Some online audiobooks start sooner, including in Android Auto.",
-      "Fixed paging in catalogue and author search results. Some books now download more reliably.",
-      "Sort options match each catalogue on the phone and in Android Auto.",
-      "Android Auto keeps search results when one source times out.",
-      "The mini-player recovers missing covers for local books.",
-      "Completed books stay available offline after another download is interrupted."
+      "Missing audiobooks appear again in the catalogue and search results.",
+      "Book cards show the cover, author, narrator and duration when available.",
+      "Views, likes and dislikes are shown when the catalogue provides them."
     ],
     "es": [
-      "Algunos audiolibros en línea empiezan a reproducirse antes, también en Android Auto.",
-      "Se ha corregido la carga de más páginas del catálogo y de las búsquedas por autor. Algunos libros se descargan con mayor fiabilidad.",
-      "El teléfono y Android Auto muestran las opciones de ordenación de cada catálogo.",
-      "Android Auto conserva los resultados recibidos si una fuente no responde a tiempo.",
-      "El minirreproductor recupera las portadas que faltan en los libros locales.",
-      "Los libros descargados siguen disponibles sin conexión si se interrumpe otra descarga."
+      "Los audiolibros que faltaban vuelven a aparecer en el catálogo y en los resultados de búsqueda.",
+      "Las fichas muestran la portada, el autor, el narrador y la duración cuando están disponibles.",
+      "Se muestran las visualizaciones y los votos positivos y negativos cuando el catálogo los proporciona."
     ],
     "fi": [
-      "Joidenkin verkkoäänikirjojen toisto alkaa nopeammin myös Android Autossa.",
-      "Luettelon ja tekijähaun seuraavat sivut latautuvat jälleen. Joidenkin kirjojen lataus toimii varmemmin.",
-      "Puhelin ja Android Auto näyttävät kunkin luettelon tukemat lajittelutavat.",
-      "Android Auto säilyttää jo saadut hakutulokset, vaikka jokin lähde ei vastaisi ajoissa.",
-      "Minisoitin palauttaa paikallisten kirjojen puuttuvia kansikuvia.",
-      "Ladatut kirjat säilyvät käytettävissä ilman verkkoyhteyttä, jos toinen lataus keskeytyy."
+      "Puuttuneet äänikirjat näkyvät taas luettelossa ja hakutuloksissa.",
+      "Kirjakortissa näkyvät kansi, tekijä, lukija ja kesto, kun tiedot ovat saatavilla.",
+      "Katselukerrat sekä tykkäykset ja ei-tykkäykset näkyvät, jos luettelo tarjoaa nämä tiedot."
     ],
     "fr": [
-      "Certains livres audio en ligne démarrent plus vite, y compris dans Android Auto.",
-      "Les pages suivantes des catalogues et des résultats de recherche par auteur se chargent à nouveau. Certains livres se téléchargent plus facilement.",
-      "Sur le téléphone et dans Android Auto, les options de tri correspondent au catalogue ouvert.",
-      "Android Auto conserve les résultats déjà reçus si une source tarde à répondre.",
-      "Le mini-lecteur rétablit les couvertures manquantes des livres locaux.",
-      "Les livres déjà téléchargés restent accessibles hors ligne si un autre téléchargement est interrompu."
+      "Les livres audio qui manquaient réapparaissent dans le catalogue et les résultats de recherche.",
+      "Les fiches affichent la couverture, l’auteur, la voix et la durée lorsque ces informations sont disponibles.",
+      "Le nombre de vues et les votes positifs ou négatifs s’affichent lorsque le catalogue les fournit."
     ],
     "ja": [
-      "一部のオンラインオーディオブックの再生開始が早くなりました。Android Autoでも改善されています。",
-      "カタログと著者検索で次のページを読み込めるように修正しました。一部の本をより安定してダウンロードできます。",
-      "スマートフォンとAndroid Autoで、カタログごとに利用できる並べ替え方法が表示されます。",
-      "Android Autoでは、応答が遅い提供元があっても、取得済みの検索結果が表示されます。",
-      "ミニプレーヤーでローカルの本の表紙が復元されます。",
-      "別のダウンロードが中断されても、ダウンロード済みの本はオフラインで聴けます。"
+      "カタログや検索結果に表示されていなかったオーディオブックが再び表示されるようになりました。",
+      "取得できる場合は、表紙、著者、朗読者、再生時間が本のカードに表示されます。",
+      "カタログにデータがある場合は、閲覧数と高評価・低評価の件数も表示されます。"
     ],
     "nl": [
-      "Sommige online luisterboeken starten sneller, ook in Android Auto.",
-      "Volgende pagina’s van de catalogus en van zoekresultaten op auteur worden weer geladen. Sommige boeken worden betrouwbaarder gedownload.",
-      "Op de telefoon en in Android Auto zijn de sorteeropties van de gekozen catalogus beschikbaar.",
-      "Android Auto behoudt resultaten die al zijn binnengekomen wanneer een bron niet op tijd reageert.",
-      "De minispeler herstelt ontbrekende omslagen van lokale boeken.",
-      "Gedownloade boeken blijven offline beschikbaar als een andere download wordt onderbroken."
+      "Ontbrekende luisterboeken verschijnen weer in de catalogus en zoekresultaten.",
+      "Boekkaarten tonen de omslag, auteur, voorlezer en duur als die gegevens beschikbaar zijn.",
+      "Weergaven en positieve en negatieve stemmen worden getoond als de catalogus ze doorgeeft."
     ],
     "pt": [
-      "Alguns audiolivros online começam a tocar mais depressa, também no Android Auto.",
-      "Foi corrigido o carregamento de mais páginas do catálogo e da pesquisa por autor. A transferência de alguns livros é mais fiável.",
-      "O telemóvel e o Android Auto mostram as opções de ordenação disponíveis em cada catálogo.",
-      "O Android Auto mantém os resultados já recebidos quando uma fonte não responde a tempo.",
-      "O minileitor recupera as capas em falta dos livros locais.",
-      "Os livros já transferidos continuam disponíveis offline quando outra transferência é interrompida."
+      "Os audiolivros que faltavam voltaram a aparecer no catálogo e nos resultados de pesquisa.",
+      "Os cartões apresentam a capa, o autor, o narrador e a duração, quando disponíveis.",
+      "As visualizações e os votos positivos e negativos são apresentados quando o catálogo fornece esses dados."
     ],
     "ru": [
-      "Некоторые онлайн-аудиокниги запускаются быстрее, в том числе в Android Auto.",
-      "Исправили подгрузку страниц каталога и поиска по автору. Некоторые книги теперь скачиваются надёжнее.",
-      "На телефоне и в Android Auto доступны сортировки каждого каталога.",
-      "Android Auto сохраняет результаты поиска, если один из источников не ответил.",
-      "Мини-плеер восстанавливает обложки локальных книг.",
-      "Скачанные книги доступны без интернета после прерывания другой загрузки."
+      "Пропавшие аудиокниги снова отображаются в каталоге и поиске.",
+      "В карточках видны обложка, автор, чтец и продолжительность, если эти данные доступны.",
+      "Если каталог передаёт счётчики просмотров, лайков и дизлайков, они отображаются в карточках."
     ],
     "sv": [
-      "Vissa ljudböcker på nätet startar snabbare, även i Android Auto.",
-      "Det går att läsa in fler sidor i katalogen och i sökresultat efter författare igen. Vissa böcker laddas ned mer tillförlitligt.",
-      "Telefonen och Android Auto visar de sorteringsalternativ som respektive katalog har stöd för.",
-      "Android Auto behåller redan hämtade sökresultat när en källa inte svarar i tid.",
-      "Minispelaren återställer saknade omslag för lokala böcker.",
-      "Färdiga nedladdningar förblir tillgängliga offline om en annan nedladdning avbryts."
+      "Ljudböcker som saknades visas åter i katalogen och sökresultaten.",
+      "Bokkorten visar omslag, författare, uppläsare och längd när uppgifterna finns.",
+      "Visningar och positiva och negativa röster visas när katalogen tillhandahåller dem."
     ],
     "tr": [
-      "Bazı çevrimiçi sesli kitaplar Android Auto’da da daha hızlı çalmaya başlar.",
-      "Katalog ve yazar aramasında sonraki sayfaların yüklenmesi düzeltildi. Bazı kitaplar artık daha güvenilir biçimde indiriliyor.",
-      "Telefonda ve Android Auto’da her kataloğun desteklediği sıralama seçenekleri gösteriliyor.",
-      "Bir kaynak zamanında yanıt vermezse Android Auto önceden gelen arama sonuçlarını koruyor.",
-      "Mini oynatıcı yerel kitapların eksik kapaklarını geri getiriyor.",
-      "Başka bir indirme kesilse bile önceden indirilen kitaplar çevrimdışı kullanılabiliyor."
+      "Eksik sesli kitaplar katalogda ve arama sonuçlarında tekrar görünüyor.",
+      "Varsa kitap kartlarında kapak, yazar, seslendiren kişi ve süre gösteriliyor.",
+      "Katalog sağladığında görüntülenme, beğeni ve beğenmeme sayıları gösteriliyor."
     ],
     "zh": [
-      "部分在线有声书可以更快开始播放，Android Auto 中也有改善。",
-      "修复了目录和按作者搜索时无法加载后续页面的问题。部分书籍的下载也更稳定。",
-      "手机和 Android Auto 会显示各目录支持的排序选项。",
-      "某个来源未能及时响应时，Android Auto 仍会保留已获取的搜索结果。",
-      "迷你播放器可以恢复本地书籍缺失的封面。",
-      "其他下载中断后，已下载的书籍仍可离线收听。"
+      "此前缺失的有声书会重新出现在目录和搜索结果中。",
+      "书籍卡片会显示可用的封面、作者、朗读者和时长。",
+      "如果目录提供浏览量、点赞数和点踩数，这些数据也会显示在卡片上。"
     ]
   }
 }
