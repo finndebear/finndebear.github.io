@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://finndebear.github.io/stplayer/"
 SITE_ROOT = BASE.removesuffix("stplayer/")
 PLAY_STORE = "https://play.google.com/store/apps/details?id=com.st.player"
+RUSTORE = "https://www.rustore.ru/catalog/app/com.st.player"
 RELEASE_PATH = "/finndebear/finndebear.github.io/releases/download/"
 LANGUAGES = ("en", "de", "es", "fi", "fr", "ja", "nl", "pt", "ru", "sv", "tr", "zh")
 LOCALES = json.loads((ROOT / "stplayer/assets/locales.json").read_text())
@@ -26,8 +27,7 @@ def language_path(lang):
 
 PAGES = tuple(("stplayer/" + language_path(lang) + ("latest/" if latest else "") + "index.html", lang, latest)
               for lang in LANGUAGES for latest in (False, True))
-COPY = {lang: dict(version=d["version"], title=d["downloadPageTitle"], description=d["downloadPageDescription"],
-                   subtitle=d["downloadSubtitle"], formats={"apk": (d["apkTitle"], d["apkBody"]),
+COPY = {lang: dict(version=d["version"], subtitle=d["downloadSubtitle"], formats={"apk": (d["apkTitle"], d["apkBody"]),
                    "zip": (d["zipTitle"], d["zipBody"])}, download=d["downloadVerb"], more=d["releaseMore"],
                    no_notes=d["noNotes"], missing_translation=d["missingNotes"], source=d["source"])
         for lang, d in LOCALES.items()}
@@ -37,7 +37,7 @@ def runtime_copy(lang):
     d = LOCALES[lang]
     return dict(version=d["version"], download=d["downloadVerb"], more=d["releaseMore"], source=d["source"],
                 empty=d["noNotes"], missing=d["missingNotes"], apk=[d["apkTitle"], d["apkBody"]],
-                zip=[d["zipTitle"], d["zipBody"]], title=d["downloadPageTitle"], description=d["downloadPageDescription"],
+                zip=[d["zipTitle"], d["zipBody"]],
                 summary=d["translatedSummary"])
 
 
@@ -77,7 +77,7 @@ def render_layouts(root):
                 badge = '<img src="' + v["assets"] + '/google-play-badge-' + lang + '.svg" height="40" alt="Google Play">'
                 v["stores"] = '<div class="store-links"><a class="play-store-link" href="' + PLAY_STORE + '">' + badge + '</a>'
                 if lang == "ru":
-                    v["stores"] += '<a class="rustore-link" href="https://www.rustore.ru/catalog/app/com.st.player"><img src="' + v["assets"] + '/rustore-badge.svg" height="40" alt="RuStore"></a>'
+                    v["stores"] += '<a class="rustore-link" href="' + RUSTORE + '"><img src="' + v["assets"] + '/rustore-badge.svg" height="40" alt="RuStore"></a>'
                 v["stores"] += '</div>'
             v["runtime"] = ''
             if kind != "guide":
@@ -261,14 +261,15 @@ def render_schema(source, release, assets, lang, is_release):
         "downloadUrl": apk["browser_download_url"], "installUrl": PLAY_STORE,
         "fileSize": str(apk["size"]) + " bytes",
         "releaseNotes": BASE + language_path(lang) + "latest/#notes-heading",
-        "author": {"@type": "Person", "name": "Finn de Bear"}, "sameAs": PLAY_STORE,
+        "author": {"@type": "Person", "name": "Finn de Bear"}, "sameAs": [PLAY_STORE, RUSTORE],
         "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD", "url": PLAY_STORE},
     }
     graph = []
     if lang == "en" and not is_release:
         graph.append(site_identity())
     graph.extend([{"@type": "WebPage", "@id": expected_url + "#webpage", "url": expected_url,
-                   "inLanguage": lang, "about": {"@id": app["@id"]}}, app])
+                   "inLanguage": lang, "isPartOf": {"@id": SITE_ROOT + "#website"},
+                   "mainEntity": {"@id": app["@id"]}}, app])
     data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2).replace("<", "\\u003c")
     return '<script type="application/ld+json">\n' + data + "\n</script>"
 
@@ -284,14 +285,6 @@ def render_site(root, check=False):
         page = root / filename
         source = outputs[page]
         if is_release:
-            title = html.escape(COPY[lang]["title"].format(version=release["tag_name"]))
-            has_zip = any(asset["name"].lower().endswith(".zip") for asset in assets)
-            formats = "APK / ZIP" if has_zip else "APK"
-            description = html.escape(COPY[lang]["description"].format(version=release["tag_name"], formats=formats), quote=True)
-            source = replace_once(source, r"<title>.*?</title>", lambda _: "<title>" + title + "</title>")
-            for attribute, key, content in (("name", "description", description), ("property", "og:title", title), ("property", "og:description", description)):
-                source = replace_once(source, r'<meta ' + attribute + '="' + key + r'" content="[^"]*">',
-                                      lambda _, a=attribute, k=key, c=content: '<meta ' + a + '="' + k + '" content="' + c + '">')
             source = replace_region(source, "GENERATED RELEASE", render_downloads(release, assets, lang))
             source = replace_region(source, "GENERATED NOTES", render_notes(release, lang))
         else:
@@ -317,8 +310,9 @@ def render_site(root, check=False):
         outputs[privacy] = source.replace('</head>', block + '\n</head>')
     for page, source in list(outputs.items()):
         if "/audiobooks/" in str(page):
-            url = Metadata(source).canonical
-            graph = {"@context": "https://schema.org", "@type": "WebPage", "url": url,
+            metadata = Metadata(source)
+            graph = {"@context": "https://schema.org", "@type": "WebPage", "@id": metadata.canonical + "#webpage",
+                     "url": metadata.canonical, "description": metadata.description, "isPartOf": {"@id": SITE_ROOT + "#website"},
                      "inLanguage": source.split('<html lang="', 1)[1].split('"', 1)[0], "about": {"@id": BASE + "#app"}}
             source = replace_region(source, "GENERATED SCHEMA", '<script type="application/ld+json">' + json.dumps(graph, ensure_ascii=False).replace('<', '\\u003c') + '</script>')
         def fingerprint(match):

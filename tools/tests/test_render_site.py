@@ -54,7 +54,10 @@ class StaticSiteTest(unittest.TestCase):
                 self.assertIn(newer["assets"][0]["browser_download_url"], source)
                 self.assertNotIn("latest.js", source)
                 if release_page:
-                    self.assertIn("9.8.7", source.split("</title>")[0])
+                    title = site.html.escape(site.LOCALES[lang]["downloadPageTitle"])
+                    self.assertIn(f"<title>{title}</title>", source)
+                    self.assertEqual(site.LOCALES[lang]["downloadPageDescription"], site.Metadata(source).description)
+                    self.assertIn("9.8.7 · Android 8.0+", source)
                     self.assertEqual(2, source.count('class="release-download-card'))
                 else:
                     self.assertEqual(2, source.count("v9.8.7 · Android 8.0+"))
@@ -201,7 +204,7 @@ class StaticSiteTest(unittest.TestCase):
         for lang, heading in (("en", "Audiobook"), ("ru", "Плеер")):
             source = self.page(lang).read_text()
             self.assertIn('<h1 id="hero-title">' + heading, source)
-            self.assertIn("Android.", source)
+            self.assertIn('Android</h1>', source)
             self.assertIn('hreflang="en" href="' + site.BASE + '"', source)
             self.assertIn('hreflang="ru" href="' + site.BASE + 'ru/"', source)
             self.assertIn('"price": 0', source)
@@ -222,17 +225,17 @@ class StaticSiteTest(unittest.TestCase):
             with self.subTest(language=language):
                 self.assertEqual(set(site.LOCALES['en']), set(text))
                 self.assertTrue(all(value.strip() for value in text.values()))
-                self.assertEqual({'version'}, set(__import__('re').findall(r'\{(\w+)\}', text['downloadPageTitle'])))
-                self.assertEqual({'version', 'formats'}, set(__import__('re').findall(r'\{(\w+)\}', text['downloadPageDescription'])))
+                self.assertNotIn('{', text['downloadPageTitle'])
+                self.assertNotIn('{', text['downloadPageDescription'])
 
     def test_inline_locale_json_cannot_terminate_its_script_element(self):
         malicious = '</script><script>window.injected = true</script>'
-        with patch.dict(site.LOCALES['en'], downloadPageTitle=malicious):
+        with patch.dict(site.LOCALES['en'], releaseMore=malicious):
             pages = site.render_layouts(self.root)
         page = pages[self.root / 'stplayer/latest/index.html']
         raw = __import__('re').search(r'<script id="release-copy" type="application/json">(.*?)</script>', page, __import__('re').S).group(1)
         self.assertNotIn('<', raw)
-        self.assertEqual(malicious, json.loads(raw)['title'])
+        self.assertEqual(malicious, json.loads(raw)['more'])
         self.assertNotIn(malicious, page)
 
 

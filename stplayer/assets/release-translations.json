@@ -1,66 +1,90 @@
 {
-  "tag": "0.1.103",
-  "bodySha256": "9d2d148f3b7dd5ef0a8964064c5a317217911ffa679454180e3522ccf3b13d26",
+  "tag": "0.1.104",
+  "bodySha256": "a4a7c78c269ae8b3287f51ad6ae4d0d2d02c3cb907cafd447ed97669038f4a34",
   "translations": {
     "de": [
-      "Fehlende Hörbücher erscheinen wieder im Katalog und in den Suchergebnissen.",
-      "Die Karten zeigen, soweit verfügbar, das Cover, den Autor, den Sprecher und die Laufzeit.",
-      "Aufrufe sowie positive und negative Bewertungen werden angezeigt, sofern der Katalog diese Angaben liefert."
+      "Die Wiedergabe wird im richtigen Kapitel an der gespeicherten Stelle fortgesetzt, auch wenn mehrere Kapitel dieselbe Audiodatei nutzen. Nach erneutem Ordnerzugriff bleiben alle Kapitel eines lokalen Hörbuchs in der Wiedergabeliste.",
+      "Unterbrochene Downloads und ausstehende Löschvorgänge werden zuverlässiger fortgesetzt. Eine Hörprobe ersetzt keine gespeicherte Vollversion mehr.",
+      "Katalogaktualisierung, Cover, Autorenlinks und Rezensionen funktionieren zuverlässiger. Katalog und Rezensionen von audioknigivse.ru sind wieder verfügbar.",
+      "Android Auto zeigt auch nach Seiten mit nicht verfügbaren Büchern weitere Ergebnisse an. Die Wiedergabe und die Wiederherstellung des Fokus auf Android TV wurden verbessert.",
+      "Die Synchronisierung großer Bibliotheken wurde verbessert."
     ],
     "en": [
-      "Missing audiobooks appear again in the catalogue and search results.",
-      "Book cards show the cover, author, narrator and duration when available.",
-      "Views, likes and dislikes are shown when the catalogue provides them."
+      "Playback restores the correct chapter and saved position, including books whose chapters share an audio file. Local books retain their full queue when folder access recovers.",
+      "Interrupted downloads and pending deletions recover more reliably. A sample can no longer replace the saved full-book audio.",
+      "Catalogue refresh, cover artwork, author links and reviews work more reliably. The audioknigivse.ru catalogue and reviews are available again.",
+      "Android Auto can browse past pages with unavailable books. Improved playback and focus recovery on Android TV.",
+      "Improved synchronisation for large libraries."
     ],
     "es": [
-      "Los audiolibros que faltaban vuelven a aparecer en el catálogo y en los resultados de búsqueda.",
-      "Las fichas muestran la portada, el autor, el narrador y la duración cuando están disponibles.",
-      "Se muestran las visualizaciones y los votos positivos y negativos cuando el catálogo los proporciona."
+      "La reproducción se reanuda en el capítulo y la posición guardados, incluso si varios capítulos comparten un archivo de audio. Los libros locales conservan su lista de reproducción al recuperar el acceso a la carpeta.",
+      "Las descargas interrumpidas y las eliminaciones pendientes se recuperan con mayor fiabilidad. Una muestra ya no puede sustituir el audio completo guardado.",
+      "La actualización del catálogo, las portadas, los enlaces de autor y las reseñas son más fiables. El catálogo y las reseñas de audioknigivse.ru vuelven a estar disponibles.",
+      "Android Auto permite seguir explorando tras páginas con libros no disponibles. Se ha mejorado la recuperación de la reproducción y del foco en Android TV.",
+      "Se ha mejorado la sincronización de bibliotecas grandes."
     ],
     "fi": [
-      "Puuttuneet äänikirjat näkyvät taas luettelossa ja hakutuloksissa.",
-      "Kirjakortissa näkyvät kansi, tekijä, lukija ja kesto, kun tiedot ovat saatavilla.",
-      "Katselukerrat sekä tykkäykset ja ei-tykkäykset näkyvät, jos luettelo tarjoaa nämä tiedot."
+      "Toisto jatkuu oikeasta luvusta ja tallennetusta kohdasta myös silloin, kun useampi luku käyttää samaa äänitiedostoa. Paikallisen kirjan koko toistojono säilyy, kun kansion käyttöoikeus palautuu.",
+      "Keskeytyneet lataukset ja odottavat poistot palautuvat luotettavammin. Ääninäyte ei enää korvaa tallennettua kokonaista äänikirjaa.",
+      "Luettelon päivitys, kansikuvat, tekijälinkit ja arvostelut toimivat luotettavammin. Audioknigivse.ru-sivuston luettelo ja arvostelut ovat jälleen saatavilla.",
+      "Android Auton selaus jatkuu myös sellaisten sivujen jälkeen, joilla on kirjoja, jotka eivät ole saatavilla. Toiston ja kohdistuksen palauttamista Android TV:ssä on parannettu.",
+      "Suurten kirjastojen synkronointia on parannettu."
     ],
     "fr": [
-      "Les livres audio qui manquaient réapparaissent dans le catalogue et les résultats de recherche.",
-      "Les fiches affichent la couverture, l’auteur, la voix et la durée lorsque ces informations sont disponibles.",
-      "Le nombre de vues et les votes positifs ou négatifs s’affichent lorsque le catalogue les fournit."
+      "La lecture reprend au bon chapitre et à la position enregistrée, même si plusieurs chapitres partagent un fichier audio. La file de lecture d’un livre local reste complète lorsque l’accès au dossier est rétabli.",
+      "La reprise des téléchargements interrompus et des suppressions en attente est plus fiable. Un extrait ne peut plus remplacer l’audio intégral enregistré.",
+      "L’actualisation du catalogue, les couvertures, les liens vers les auteurs et les avis sont plus fiables. Le catalogue et les avis d’audioknigivse.ru sont de nouveau disponibles.",
+      "Android Auto permet de poursuivre la navigation au-delà des pages contenant des livres indisponibles. La reprise de la lecture et la restauration du focus ont été améliorées sur Android TV.",
+      "La synchronisation des grandes bibliothèques a été améliorée."
     ],
     "ja": [
-      "カタログや検索結果に表示されていなかったオーディオブックが再び表示されるようになりました。",
-      "取得できる場合は、表紙、著者、朗読者、再生時間が本のカードに表示されます。",
-      "カタログにデータがある場合は、閲覧数と高評価・低評価の件数も表示されます。"
+      "複数の章が同じ音声ファイルを使う場合でも、正しい章の保存位置から再生を再開できます。フォルダーへのアクセスが復旧しても、端末内の本の再生キューはすべて保持されます。",
+      "中断されたダウンロードや保留中の削除がより確実に再開されます。試聴用の音声が保存済みの完全版を置き換えることはなくなりました。",
+      "カタログの更新、表紙、著者へのリンク、レビューの表示が改善されました。audioknigivse.ru のカタログとレビューが再び利用できます。",
+      "Android Auto で、利用できない本が含まれるページの先も閲覧できます。Android TV での再生とフォーカスの復旧が改善されました。",
+      "大規模なライブラリの同期が改善されました。"
     ],
     "nl": [
-      "Ontbrekende luisterboeken verschijnen weer in de catalogus en zoekresultaten.",
-      "Boekkaarten tonen de omslag, auteur, voorlezer en duur als die gegevens beschikbaar zijn.",
-      "Weergaven en positieve en negatieve stemmen worden getoond als de catalogus ze doorgeeft."
+      "Het afspelen gaat verder in het juiste hoofdstuk op de opgeslagen positie, ook als meerdere hoofdstukken hetzelfde audiobestand delen. Zodra een map weer toegankelijk is, blijft de volledige afspeellijst van het lokale boek behouden.",
+      "Onderbroken downloads en openstaande verwijderingen worden betrouwbaarder hervat. Een luisterfragment kan de opgeslagen audio van het volledige boek niet meer vervangen.",
+      "Catalogusvernieuwing, omslagen, auteurslinks en recensies werken betrouwbaarder. De catalogus en recensies van audioknigivse.ru zijn weer beschikbaar.",
+      "In Android Auto kun je verder bladeren na pagina’s met onbeschikbare boeken. Het herstel van afspelen en focus is verbeterd op Android TV.",
+      "Synchronisatie van grote bibliotheken is verbeterd."
     ],
     "pt": [
-      "Os audiolivros que faltavam voltaram a aparecer no catálogo e nos resultados de pesquisa.",
-      "Os cartões apresentam a capa, o autor, o narrador e a duração, quando disponíveis.",
-      "As visualizações e os votos positivos e negativos são apresentados quando o catálogo fornece esses dados."
+      "A reprodução é retomada no capítulo e na posição guardados, mesmo quando vários capítulos usam o mesmo ficheiro de áudio. Quando a pasta volta a estar acessível, a fila de reprodução do livro local mantém-se completa.",
+      "As transferências interrompidas e as eliminações pendentes são retomadas com maior fiabilidade. Uma amostra já não pode substituir o áudio completo guardado.",
+      "A atualização do catálogo, as capas, as ligações para os autores e as avaliações funcionam com maior fiabilidade. O catálogo e as avaliações de audioknigivse.ru voltaram a estar disponíveis.",
+      "No Android Auto é possível continuar a navegar após páginas com livros indisponíveis. O restauro da reprodução e do foco no Android TV foi melhorado.",
+      "A sincronização de bibliotecas grandes foi melhorada."
     ],
     "ru": [
-      "Пропавшие аудиокниги снова отображаются в каталоге и поиске.",
-      "В карточках видны обложка, автор, чтец и продолжительность, если эти данные доступны.",
-      "Если каталог передаёт счётчики просмотров, лайков и дизлайков, они отображаются в карточках."
+      "Воспроизведение возобновляется с нужной главы и позиции, даже если несколько глав используют один аудиофайл. После восстановления доступа к папке сохраняется очередь локальной книги.",
+      "Прерванные загрузки и удаления надёжнее восстанавливаются. Фрагмент для ознакомления больше не подменяет сохранённый звук полной книги.",
+      "Исправлены обновление каталогов, обложки, ссылки на авторов и отзывы. Восстановлены каталог и отзывы «Аудиокниги все».",
+      "Android Auto продолжает поиск книг после страниц с недоступными записями. Исправлено восстановление воспроизведения и фокуса на Android TV.",
+      "Улучшена синхронизация больших библиотек."
     ],
     "sv": [
-      "Ljudböcker som saknades visas åter i katalogen och sökresultaten.",
-      "Bokkorten visar omslag, författare, uppläsare och längd när uppgifterna finns.",
-      "Visningar och positiva och negativa röster visas när katalogen tillhandahåller dem."
+      "Uppspelningen fortsätter i rätt kapitel på den sparade positionen, även om flera kapitel delar samma ljudfil. Hela uppspelningskön för en lokal bok finns kvar när mappen blir tillgänglig igen.",
+      "Avbrutna hämtningar och väntande borttagningar återupptas mer tillförlitligt. Ett provklipp kan inte längre ersätta den sparade ljudfilen för hela boken.",
+      "Kataloguppdatering, omslag, författarlänkar och recensioner fungerar mer tillförlitligt. Katalogen och recensionerna på audioknigivse.ru är tillgängliga igen.",
+      "I Android Auto går det att fortsätta bläddra efter sidor med otillgängliga böcker. Återställning av uppspelning och fokus har förbättrats på Android TV.",
+      "Synkronisering av stora bibliotek har förbättrats."
     ],
     "tr": [
-      "Eksik sesli kitaplar katalogda ve arama sonuçlarında tekrar görünüyor.",
-      "Varsa kitap kartlarında kapak, yazar, seslendiren kişi ve süre gösteriliyor.",
-      "Katalog sağladığında görüntülenme, beğeni ve beğenmeme sayıları gösteriliyor."
+      "Birden fazla bölüm aynı ses dosyasını kullansa da dinleme, doğru bölümde kaydedilen konumdan devam eder. Klasöre erişim geri geldiğinde yerel kitabın tüm oynatma sırası korunur.",
+      "Yarıda kalan indirmeler ve bekleyen silme işlemleri daha güvenilir biçimde devam eder. Bir ön dinleme parçası artık kaydedilmiş tam kitap sesinin yerini alamaz.",
+      "Kataloğu yenileme, kapaklar, yazar bağlantıları ve incelemeler daha güvenilir çalışır. audioknigivse.ru kataloğu ve incelemeleri yeniden kullanılabilir.",
+      "Android Auto’da kullanılamayan kitapların olduğu sayfalardan sonra gezinmeye devam edebilirsiniz. Android TV’de oynatma ve odağın geri yüklenmesi iyileştirildi.",
+      "Büyük kitaplıkların eşitlenmesi iyileştirildi."
     ],
     "zh": [
-      "此前缺失的有声书会重新出现在目录和搜索结果中。",
-      "书籍卡片会显示可用的封面、作者、朗读者和时长。",
-      "如果目录提供浏览量、点赞数和点踩数，这些数据也会显示在卡片上。"
+      "即使多个章节共用一个音频文件，也会从正确的章节和已保存的位置继续播放。恢复文件夹访问权限后，本地图书的完整播放队列会保留。",
+      "中断的下载和待处理的删除操作可以更可靠地恢复。试听片段不会再替换已保存的完整图书音频。",
+      "目录刷新、封面、作者链接和评论更可靠。audioknigivse.ru 的目录和评论已恢复。",
+      "Android Auto 可以继续浏览包含不可用图书的页面之后的内容。Android TV 的播放和焦点恢复已改进。",
+      "改进了大型书库的同步。"
     ]
   }
 }

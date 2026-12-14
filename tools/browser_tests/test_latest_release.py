@@ -85,14 +85,12 @@ class LatestReleaseBrowserTest(unittest.TestCase):
                 self.assertEqual(self.release['assets'][0]['browser_download_url'], app['downloadUrl'])
                 page.close()
 
-    def test_release_pages_update_files_localized_notes_and_metadata_on_mobile(self):
+    def test_release_pages_update_files_and_localized_notes_on_mobile(self):
         for path, present, absent in (('/stplayer/latest/', 'New release', 'Новая версия'),
                                       ('/stplayer/ru/latest/', 'Новая версия', 'New release')):
             with self.subTest(path=path):
                 page = self.open(path, width=390)
-                self.assertIn('9.8.7', page.title())
                 self.assertIn('9.8.7', page.locator('#release-title').text_content())
-                self.assertIn('9.8.7', page.locator('meta[name="description"]').get_attribute('content'))
                 self.assertEqual(2, page.locator('.release-download-card').count())
                 notes = page.locator('#release-notes').text_content()
                 self.assertIn(present, notes)
@@ -148,27 +146,26 @@ class LatestReleaseBrowserTest(unittest.TestCase):
         self.assertGreater(page.locator('#release-notes li').count(), 0)
         self.assertTrue(page.locator('#release-fallback a').is_visible())
 
-    def test_homepage_icon_and_waves_keep_equal_dimensions_without_overflow(self):
+    def test_homepage_art_scales_on_desktop_and_leaves_mobile_room_for_features(self):
         for width in (320, 390, 768, 900, 1024, 1050, 1051, 1280, 1440):
             dimensions = []
             for path in ('/stplayer/', '/stplayer/ru/'):
                 with self.subTest(path=path, width=width):
                     page = self.open(path, width=width)
-                    dimensions.append(page.locator('.hero-art').evaluate('''art =>
-                        [art, ...art.querySelectorAll('.hero-icon, .soundwave, .sound-ring')]
-                            .map(element => {
-                                const bounds = element.getBoundingClientRect();
-                                return [bounds.width, bounds.height];
-                            })'''))
-                    self.assertGreater(page.locator('.hero-icon').evaluate('image => image.naturalWidth'), 0)
-                    self.assertEqual(1, page.locator('.soundwave').count())
-                    self.assertEqual(2, page.locator('.sound-ring').count())
-                    self.assertEqual(0, page.locator('.player-screen').count())
+                    art = page.locator('.hero-art')
+                    self.assertEqual(width > 760, art.is_visible())
+                    dimensions.append(art.bounding_box())
+                    if width > 760:
+                        self.assertGreater(page.locator('.hero-icon').evaluate('image => image.naturalWidth'), 0)
+                    else:
+                        self.assertLess(page.locator('#features').bounding_box()['y'], 650)
                     self.assertEqual(3, page.locator('#features article.feature').count())
                     self.assertFalse(page.evaluate('document.documentElement.scrollWidth > innerWidth'))
                     page.close()
             with self.subTest(width=width):
-                self.assertEqual(dimensions[0], dimensions[1])
+                if width > 760:
+                    self.assertEqual(dimensions[0]['width'], dimensions[1]['width'])
+                    self.assertEqual(dimensions[0]['height'], dimensions[1]['height'])
 
     def test_store_badges_are_localized_svg_and_rustore_follows_google_only_in_russian(self):
         for language in json.loads((ROOT / 'stplayer/assets/locales.json').read_text()):
@@ -236,7 +233,9 @@ class LatestReleaseBrowserTest(unittest.TestCase):
             with self.subTest(language=language):
                 prefix = '/stplayer/' + ('' if language == 'en' else language + '/')
                 page = self.open(prefix + 'latest/')
-                self.assertEqual(text['downloadPageTitle'].format(version='9.8.7'), page.title())
+                self.assertEqual(text['downloadPageTitle'], page.title())
+                self.assertEqual(text['downloadPageDescription'],
+                                 page.locator('meta[name="description"]').get_attribute('content'))
                 self.assertIn(text['apkTitle'], page.locator('.format-apk h2').text_content())
                 self.assertIn(text['version'].format(version='9.8.7'), page.locator('#release-title').text_content())
                 if language not in ('en', 'ru'):

@@ -10,7 +10,7 @@
   const repository = 'finndebear/finndebear.github.io';
   const language = document.documentElement.lang;
   const copy = JSON.parse(document.getElementById('release-copy').textContent);
-  const format = (text, version, formats = '') => text.replaceAll('{version}', version).replaceAll('{formats}', formats);
+  const format = (text, version) => text.replaceAll('{version}', version);
   const element = (tag, text, className) => {
     const node = document.createElement(tag);
     if (text !== undefined) node.textContent = text;
@@ -103,12 +103,6 @@
       downloads.replaceChildren(...cards);
       document.getElementById('release-title').textContent = format(copy.version, release.tag_name);
       document.getElementById('release-notes').replaceChildren(notes);
-      document.title = format(copy.title, release.tag_name);
-      const formats = assets.map(asset => asset.name.split('.').pop().toUpperCase()).join(' / ');
-      const description = format(copy.description, release.tag_name, formats);
-      document.querySelector('meta[name="description"]').content = description;
-      document.querySelector('meta[property="og:description"]').content = description;
-      document.querySelector('meta[property="og:title"]').content = document.title;
     }
     document.querySelectorAll('script[type="application/ld+json"]').forEach(script => {
       const schema = JSON.parse(script.textContent);
@@ -117,7 +111,6 @@
         node.softwareVersion = release.tag_name.replace(/^v/, '');
         node.downloadUrl = apk.browser_download_url;
         node.fileSize = `${apk.size} bytes`;
-        node.description = document.querySelector('meta[name="description"]').content;
       }
       script.textContent = JSON.stringify(schema).replace(/</g, '\\u003c');
     });
