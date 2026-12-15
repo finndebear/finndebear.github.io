@@ -1,90 +1,90 @@
 {
-  "tag": "0.1.104",
-  "bodySha256": "a4a7c78c269ae8b3287f51ad6ae4d0d2d02c3cb907cafd447ed97669038f4a34",
+  "tag": "0.1.105",
+  "bodySha256": "fb5cd7f593d60bf220d29aafbb1e6a5d953c968a85772f376a9e658e0920b609",
   "translations": {
     "de": [
-      "Die Wiedergabe wird im richtigen Kapitel an der gespeicherten Stelle fortgesetzt, auch wenn mehrere Kapitel dieselbe Audiodatei nutzen. Nach erneutem Ordnerzugriff bleiben alle Kapitel eines lokalen Hörbuchs in der Wiedergabeliste.",
-      "Unterbrochene Downloads und ausstehende Löschvorgänge werden zuverlässiger fortgesetzt. Eine Hörprobe ersetzt keine gespeicherte Vollversion mehr.",
-      "Katalogaktualisierung, Cover, Autorenlinks und Rezensionen funktionieren zuverlässiger. Katalog und Rezensionen von audioknigivse.ru sind wieder verfügbar.",
-      "Android Auto zeigt auch nach Seiten mit nicht verfügbaren Büchern weitere Ergebnisse an. Die Wiedergabe und die Wiederherstellung des Fokus auf Android TV wurden verbessert.",
-      "Die Synchronisierung großer Bibliotheken wurde verbessert."
+      "Mehr Abstand zwischen den Tasten im Player verhindert versehentliche Eingaben. Geschwindigkeit, Tonhöhe und Einschlaftimer lassen sich auch auf kleinen Bildschirmen leichter einstellen.",
+      "Die illustrierte Hilfe zeigt dieselben Symbole wie die App. Auf Smartphones und Tablets lassen sich alle Abschnitte auf einmal öffnen oder schließen. Beim Drehen des Geräts bleiben geöffnete Abschnitte offen.",
+      "Buchtitel und Zeitangaben sind bei großer Schrift besser lesbar. Links sind im hellen und dunklen Design deutlicher zu erkennen.",
+      "Wenn die Suche im Verlauf oder in den Favoriten keine Treffer liefert, erscheint ein Hinweis über der Tastatur. Nach erneuter Freigabe eines Ordners fragt die Bibliothek nicht mehr nach dem Zugriff.",
+      "Auf dem Fernseher ist die Auswahl deutlicher hervorgehoben. Mit der Fernbedienung lässt sich die Hilfe absatzweise lesen."
     ],
     "en": [
-      "Playback restores the correct chapter and saved position, including books whose chapters share an audio file. Local books retain their full queue when folder access recovers.",
-      "Interrupted downloads and pending deletions recover more reliably. A sample can no longer replace the saved full-book audio.",
-      "Catalogue refresh, cover artwork, author links and reviews work more reliably. The audioknigivse.ru catalogue and reviews are available again.",
-      "Android Auto can browse past pages with unavailable books. Improved playback and focus recovery on Android TV.",
-      "Improved synchronisation for large libraries."
+      "More space between player buttons helps prevent accidental taps. Speed, pitch and the sleep timer are easier to adjust on small screens.",
+      "Illustrated Help uses the same icons as the app. On phones and tablets, you can expand or collapse all sections at once. Open sections stay open when you rotate the screen.",
+      "Book titles and playback times are easier to read with large text. Links stand out in both light and dark themes.",
+      "If a search in History or Favorites finds nothing, a message appears above the keyboard. The library no longer asks again after you restore folder access.",
+      "On TV, the selected control is easier to see. You can move through Help one paragraph at a time with the remote."
     ],
     "es": [
-      "La reproducción se reanuda en el capítulo y la posición guardados, incluso si varios capítulos comparten un archivo de audio. Los libros locales conservan su lista de reproducción al recuperar el acceso a la carpeta.",
-      "Las descargas interrumpidas y las eliminaciones pendientes se recuperan con mayor fiabilidad. Una muestra ya no puede sustituir el audio completo guardado.",
-      "La actualización del catálogo, las portadas, los enlaces de autor y las reseñas son más fiables. El catálogo y las reseñas de audioknigivse.ru vuelven a estar disponibles.",
-      "Android Auto permite seguir explorando tras páginas con libros no disponibles. Se ha mejorado la recuperación de la reproducción y del foco en Android TV.",
-      "Se ha mejorado la sincronización de bibliotecas grandes."
+      "Los botones del reproductor están más separados para evitar pulsaciones accidentales. Es más fácil ajustar la velocidad, el tono y el temporizador de apagado en pantallas pequeñas.",
+      "La ayuda ilustrada usa los mismos iconos que la aplicación. En móviles y tabletas puedes abrir o cerrar todas las secciones a la vez. Las secciones abiertas se mantienen al girar la pantalla.",
+      "Los títulos y los tiempos de reproducción se leen mejor con letra grande. Los enlaces destacan más tanto en el tema claro como en el oscuro.",
+      "Si una búsqueda en el historial o en favoritos no da resultados, aparece un aviso sobre el teclado. La biblioteca ya no vuelve a pedir permiso después de recuperar el acceso a una carpeta.",
+      "En el televisor se distingue mejor el control seleccionado. Con el mando puedes recorrer la ayuda párrafo a párrafo."
     ],
     "fi": [
-      "Toisto jatkuu oikeasta luvusta ja tallennetusta kohdasta myös silloin, kun useampi luku käyttää samaa äänitiedostoa. Paikallisen kirjan koko toistojono säilyy, kun kansion käyttöoikeus palautuu.",
-      "Keskeytyneet lataukset ja odottavat poistot palautuvat luotettavammin. Ääninäyte ei enää korvaa tallennettua kokonaista äänikirjaa.",
-      "Luettelon päivitys, kansikuvat, tekijälinkit ja arvostelut toimivat luotettavammin. Audioknigivse.ru-sivuston luettelo ja arvostelut ovat jälleen saatavilla.",
-      "Android Auton selaus jatkuu myös sellaisten sivujen jälkeen, joilla on kirjoja, jotka eivät ole saatavilla. Toiston ja kohdistuksen palauttamista Android TV:ssä on parannettu.",
-      "Suurten kirjastojen synkronointia on parannettu."
+      "Soittimen painikkeiden välissä on enemmän tilaa, jotta et paina väärää painiketta vahingossa. Nopeutta, äänenkorkeutta ja uniajastinta on helpompi säätää pienellä näytöllä.",
+      "Kuvitetussa ohjeessa on samat kuvakkeet kuin sovelluksessa. Puhelimella ja tabletilla voit avata tai sulkea kaikki osiot kerralla. Avoimet osiot pysyvät auki, kun käännät näyttöä.",
+      "Kirjojen nimet ja toistoajat erottuvat paremmin suurella tekstikoolla. Linkit näkyvät selkeämmin sekä vaaleassa että tummassa teemassa.",
+      "Jos haku historiasta tai suosikeista ei tuota tuloksia, näppäimistön yläpuolelle tulee ilmoitus. Kirjasto ei enää pyydä kansion käyttöoikeutta uudelleen, kun olet palauttanut sen.",
+      "Televisiossa valittu toiminto erottuu aiempaa paremmin. Voit selata ohjetta kaukosäätimellä kappale kerrallaan."
     ],
     "fr": [
-      "La lecture reprend au bon chapitre et à la position enregistrée, même si plusieurs chapitres partagent un fichier audio. La file de lecture d’un livre local reste complète lorsque l’accès au dossier est rétabli.",
-      "La reprise des téléchargements interrompus et des suppressions en attente est plus fiable. Un extrait ne peut plus remplacer l’audio intégral enregistré.",
-      "L’actualisation du catalogue, les couvertures, les liens vers les auteurs et les avis sont plus fiables. Le catalogue et les avis d’audioknigivse.ru sont de nouveau disponibles.",
-      "Android Auto permet de poursuivre la navigation au-delà des pages contenant des livres indisponibles. La reprise de la lecture et la restauration du focus ont été améliorées sur Android TV.",
-      "La synchronisation des grandes bibliothèques a été améliorée."
+      "Les boutons du lecteur sont plus espacés pour éviter les appuis involontaires. La vitesse, la hauteur du son et la minuterie de sommeil sont plus faciles à régler sur les petits écrans.",
+      "L’aide illustrée reprend les icônes de l’application. Sur téléphone et tablette, vous pouvez ouvrir ou fermer toutes les sections à la fois. Les sections ouvertes le restent quand vous faites pivoter l’écran.",
+      "Les titres et les durées de lecture sont plus lisibles en gros caractères. Les liens ressortent mieux dans les thèmes clair et sombre.",
+      "Si une recherche dans l’historique ou les favoris ne donne aucun résultat, un message apparaît au-dessus du clavier. La bibliothèque ne redemande plus l’accès à un dossier une fois l’autorisation rétablie.",
+      "Sur le téléviseur, la commande sélectionnée est plus visible. La télécommande permet de parcourir l’aide paragraphe par paragraphe."
     ],
     "ja": [
-      "複数の章が同じ音声ファイルを使う場合でも、正しい章の保存位置から再生を再開できます。フォルダーへのアクセスが復旧しても、端末内の本の再生キューはすべて保持されます。",
-      "中断されたダウンロードや保留中の削除がより確実に再開されます。試聴用の音声が保存済みの完全版を置き換えることはなくなりました。",
-      "カタログの更新、表紙、著者へのリンク、レビューの表示が改善されました。audioknigivse.ru のカタログとレビューが再び利用できます。",
-      "Android Auto で、利用できない本が含まれるページの先も閲覧できます。Android TV での再生とフォーカスの復旧が改善されました。",
-      "大規模なライブラリの同期が改善されました。"
+      "誤ってタップしにくいように、プレーヤーのボタンの間隔を広げました。小さな画面でも再生速度や音の高さ、スリープタイマーを調整しやすくなりました。",
+      "ヘルプにアプリと同じアイコンを追加しました。スマートフォンやタブレットでは、すべての項目をまとめて開閉できます。画面を回転しても、開いていた項目はそのまま表示されます。",
+      "文字を大きくしても本のタイトルや再生時間が読みやすくなりました。ライトテーマでもダークテーマでもリンクが見つけやすくなりました。",
+      "履歴やお気に入りを検索して該当する本がない場合は、キーボードの上にメッセージが表示されます。フォルダへのアクセスを再度許可した後も、ライブラリで許可を求められる問題を修正しました。",
+      "テレビでは選択中のボタンが見やすくなりました。リモコンでヘルプを段落ごとに読み進められます。"
     ],
     "nl": [
-      "Het afspelen gaat verder in het juiste hoofdstuk op de opgeslagen positie, ook als meerdere hoofdstukken hetzelfde audiobestand delen. Zodra een map weer toegankelijk is, blijft de volledige afspeellijst van het lokale boek behouden.",
-      "Onderbroken downloads en openstaande verwijderingen worden betrouwbaarder hervat. Een luisterfragment kan de opgeslagen audio van het volledige boek niet meer vervangen.",
-      "Catalogusvernieuwing, omslagen, auteurslinks en recensies werken betrouwbaarder. De catalogus en recensies van audioknigivse.ru zijn weer beschikbaar.",
-      "In Android Auto kun je verder bladeren na pagina’s met onbeschikbare boeken. Het herstel van afspelen en focus is verbeterd op Android TV.",
-      "Synchronisatie van grote bibliotheken is verbeterd."
+      "De knoppen van de speler staan verder uit elkaar om onbedoeld tikken te voorkomen. Op kleine schermen stel je de snelheid, toonhoogte en slaaptimer makkelijker in.",
+      "De geïllustreerde hulp gebruikt dezelfde pictogrammen als de app. Op telefoons en tablets kun je alle onderdelen tegelijk in- of uitklappen. Open onderdelen blijven open als je het scherm draait.",
+      "Boektitels en afspeeltijden zijn beter leesbaar bij een groot lettertype. Links vallen meer op in zowel het lichte als het donkere thema.",
+      "Als je zoekopdracht in de geschiedenis of favorieten niets oplevert, verschijnt er een melding boven het toetsenbord. De bibliotheek vraagt niet opnieuw om toegang nadat je de toegang tot een map hebt hersteld.",
+      "Op tv is beter te zien welke knop is geselecteerd. Met de afstandsbediening kun je per alinea door de hulp bladeren."
     ],
     "pt": [
-      "A reprodução é retomada no capítulo e na posição guardados, mesmo quando vários capítulos usam o mesmo ficheiro de áudio. Quando a pasta volta a estar acessível, a fila de reprodução do livro local mantém-se completa.",
-      "As transferências interrompidas e as eliminações pendentes são retomadas com maior fiabilidade. Uma amostra já não pode substituir o áudio completo guardado.",
-      "A atualização do catálogo, as capas, as ligações para os autores e as avaliações funcionam com maior fiabilidade. O catálogo e as avaliações de audioknigivse.ru voltaram a estar disponíveis.",
-      "No Android Auto é possível continuar a navegar após páginas com livros indisponíveis. O restauro da reprodução e do foco no Android TV foi melhorado.",
-      "A sincronização de bibliotecas grandes foi melhorada."
+      "Os botões do leitor estão mais afastados para evitar toques acidentais. É mais fácil ajustar a velocidade, a altura do som e o temporizador de sono em ecrãs pequenos.",
+      "A ajuda ilustrada usa os mesmos ícones da aplicação. No telemóvel ou tablet, pode abrir ou fechar todas as secções de uma só vez. As secções abertas mantêm-se abertas ao rodar o ecrã.",
+      "Os títulos dos livros e os tempos de reprodução são mais legíveis com letra grande. As ligações destacam-se nos temas claro e escuro.",
+      "Se uma pesquisa no histórico ou nos favoritos não devolver resultados, aparece um aviso acima do teclado. A biblioteca deixou de pedir autorização após o restabelecimento do acesso a uma pasta.",
+      "Na televisão, é mais fácil identificar o botão selecionado. Pode percorrer a ajuda parágrafo a parágrafo com o comando."
     ],
     "ru": [
-      "Воспроизведение возобновляется с нужной главы и позиции, даже если несколько глав используют один аудиофайл. После восстановления доступа к папке сохраняется очередь локальной книги.",
-      "Прерванные загрузки и удаления надёжнее восстанавливаются. Фрагмент для ознакомления больше не подменяет сохранённый звук полной книги.",
-      "Исправлены обновление каталогов, обложки, ссылки на авторов и отзывы. Восстановлены каталог и отзывы «Аудиокниги все».",
-      "Android Auto продолжает поиск книг после страниц с недоступными записями. Исправлено восстановление воспроизведения и фокуса на Android TV.",
-      "Улучшена синхронизация больших библиотек."
+      "Между кнопками плеера стало больше места, чтобы реже нажимать соседнюю по ошибке. На небольших экранах удобнее настраивать скорость, высоту тона и таймер сна.",
+      "В справке появились такие же значки, как в приложении. На телефонах и планшетах все разделы можно развернуть или свернуть одним нажатием. При повороте экрана открытые разделы остаются открытыми.",
+      "При крупном шрифте названия книг и время воспроизведения легче читать. Ссылки стали заметнее в светлой и тёмной темах.",
+      "Если поиск в «Истории» или «Избранном» ничего не нашёл, над клавиатурой появляется сообщение. После восстановления доступа к папке библиотека больше не запрашивает разрешение повторно.",
+      "На телевизоре лучше видно, какая кнопка выбрана. С помощью пульта можно переходить от абзаца к абзацу в справке."
     ],
     "sv": [
-      "Uppspelningen fortsätter i rätt kapitel på den sparade positionen, även om flera kapitel delar samma ljudfil. Hela uppspelningskön för en lokal bok finns kvar när mappen blir tillgänglig igen.",
-      "Avbrutna hämtningar och väntande borttagningar återupptas mer tillförlitligt. Ett provklipp kan inte längre ersätta den sparade ljudfilen för hela boken.",
-      "Kataloguppdatering, omslag, författarlänkar och recensioner fungerar mer tillförlitligt. Katalogen och recensionerna på audioknigivse.ru är tillgängliga igen.",
-      "I Android Auto går det att fortsätta bläddra efter sidor med otillgängliga böcker. Återställning av uppspelning och fokus har förbättrats på Android TV.",
-      "Synkronisering av stora bibliotek har förbättrats."
+      "Mer utrymme mellan spelarens knappar minskar risken för feltryck. Det är enklare att ställa in hastighet, tonhöjd och insomningstimer på små skärmar.",
+      "Den illustrerade hjälpen använder samma ikoner som appen. På mobiler och surfplattor kan du öppna eller stänga alla avsnitt samtidigt. Öppna avsnitt förblir öppna när du roterar skärmen.",
+      "Boktitlar och uppspelningstider är lättare att läsa med stor text. Länkar syns tydligare i både ljust och mörkt tema.",
+      "Om en sökning i historiken eller bland favoriterna inte ger några träffar visas ett meddelande ovanför tangentbordet. Biblioteket ber inte längre om åtkomst till en mapp när du har återställt behörigheten.",
+      "På tv är det lättare att se vilken knapp som är markerad. Med fjärrkontrollen kan du bläddra i hjälpen ett stycke i taget."
     ],
     "tr": [
-      "Birden fazla bölüm aynı ses dosyasını kullansa da dinleme, doğru bölümde kaydedilen konumdan devam eder. Klasöre erişim geri geldiğinde yerel kitabın tüm oynatma sırası korunur.",
-      "Yarıda kalan indirmeler ve bekleyen silme işlemleri daha güvenilir biçimde devam eder. Bir ön dinleme parçası artık kaydedilmiş tam kitap sesinin yerini alamaz.",
-      "Kataloğu yenileme, kapaklar, yazar bağlantıları ve incelemeler daha güvenilir çalışır. audioknigivse.ru kataloğu ve incelemeleri yeniden kullanılabilir.",
-      "Android Auto’da kullanılamayan kitapların olduğu sayfalardan sonra gezinmeye devam edebilirsiniz. Android TV’de oynatma ve odağın geri yüklenmesi iyileştirildi.",
-      "Büyük kitaplıkların eşitlenmesi iyileştirildi."
+      "Yanlışlıkla dokunma riskini azaltmak için oynatıcı düğmelerinin arasını açtık. Küçük ekranlarda hızı, ses perdesini ve uyku zamanlayıcısını ayarlamak artık daha kolay.",
+      "Görsel yardımda uygulamadaki simgeler kullanılıyor. Telefon ve tabletlerde tüm bölümleri tek dokunuşla açıp kapatabilirsiniz. Ekranı döndürdüğünüzde açık bölümler kapanmaz.",
+      "Büyük yazı kullanırken kitap adlarını ve oynatma sürelerini okumak kolaylaştı. Bağlantılar hem açık hem de koyu temada daha belirgin.",
+      "Geçmişte veya favorilerde arama sonucu bulunamazsa klavyenin üzerinde bir mesaj görünür. Klasöre erişim iznini geri verdiğinizde kitaplık artık tekrar izin istemez.",
+      "Televizyonda hangi düğmenin seçili olduğu daha net görünüyor. Kumandayla yardım metninde paragraf paragraf ilerleyebilirsiniz."
     ],
     "zh": [
-      "即使多个章节共用一个音频文件，也会从正确的章节和已保存的位置继续播放。恢复文件夹访问权限后，本地图书的完整播放队列会保留。",
-      "中断的下载和待处理的删除操作可以更可靠地恢复。试听片段不会再替换已保存的完整图书音频。",
-      "目录刷新、封面、作者链接和评论更可靠。audioknigivse.ru 的目录和评论已恢复。",
-      "Android Auto 可以继续浏览包含不可用图书的页面之后的内容。Android TV 的播放和焦点恢复已改进。",
-      "改进了大型书库的同步。"
+      "播放器按钮之间的间距更大，减少了误触。在小屏幕上调整播放速度、音调和睡眠定时器也更方便了。",
+      "图文帮助采用与应用内相同的图标。在手机和平板电脑上，可以一键展开或折叠所有章节。旋转屏幕后，已展开的章节会保持展开。",
+      "使用大号字体时，书名和播放时间更容易阅读。浅色和深色主题中的链接都更醒目。",
+      "在历史记录或收藏中搜索时，如果没有匹配结果，键盘上方会显示提示。恢复文件夹访问权限后，书库不会再重复请求授权。",
+      "在电视上，当前选中的按钮更醒目。使用遥控器可以逐段浏览帮助内容。"
     ]
   }
 }
