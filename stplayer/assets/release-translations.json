@@ -1,90 +1,90 @@
 {
-  "tag": "0.1.105",
-  "bodySha256": "fb5cd7f593d60bf220d29aafbb1e6a5d953c968a85772f376a9e658e0920b609",
+  "tag": "0.1.106",
+  "bodySha256": "21267123f746c8a5a66004e44c25c89ddcbbc19f72284c0583d2734cb5134f2b",
   "translations": {
     "de": [
-      "Mehr Abstand zwischen den Tasten im Player verhindert versehentliche Eingaben. Geschwindigkeit, Tonhöhe und Einschlaftimer lassen sich auch auf kleinen Bildschirmen leichter einstellen.",
-      "Die illustrierte Hilfe zeigt dieselben Symbole wie die App. Auf Smartphones und Tablets lassen sich alle Abschnitte auf einmal öffnen oder schließen. Beim Drehen des Geräts bleiben geöffnete Abschnitte offen.",
-      "Buchtitel und Zeitangaben sind bei großer Schrift besser lesbar. Links sind im hellen und dunklen Design deutlicher zu erkennen.",
-      "Wenn die Suche im Verlauf oder in den Favoriten keine Treffer liefert, erscheint ein Hinweis über der Tastatur. Nach erneuter Freigabe eines Ordners fragt die Bibliothek nicht mehr nach dem Zugriff.",
-      "Auf dem Fernseher ist die Auswahl deutlicher hervorgehoben. Mit der Fernbedienung lässt sich die Hilfe absatzweise lesen."
+      "Probiere Panorama unter Einstellungen → Erscheinungsbild → Skin aus. Auf dem Smartphone oder Tablet kannst du zwischen Bücherregal und Liste wechseln. Klassisch bleibt die Voreinstellung.",
+      "Der Player kann die Farben des Covers übernehmen. Für jeden Skin kannst du ein eigenes Farbdesign auswählen. Deine Auswahl bleibt beim Wechsel erhalten.",
+      "Unter „Aktiv“ findest du angefangene Hörbücher. In langen Kapitellisten kannst du nach Titel oder Nummer suchen. Im Miniplayer kannst du 30 Sekunden zurückspringen.",
+      "Stelle den Einschlaftimer auf 15, 30, 45 oder 60 Minuten oder bis zum Ende des Titels. Auf der Buchseite kannst du beim Hören Lesezeichen setzen.",
+      "Bei der Sortierung „Zuletzt“ stehen neu hinzugefügte Favoriten oben. Ein Fehler, durch den beim Wischen nach einem Tab- oder Suchwechsel das falsche Buch entfernt werden konnte, wurde behoben."
     ],
     "en": [
-      "More space between player buttons helps prevent accidental taps. Speed, pitch and the sleep timer are easier to adjust on small screens.",
-      "Illustrated Help uses the same icons as the app. On phones and tablets, you can expand or collapse all sections at once. Open sections stay open when you rotate the screen.",
-      "Book titles and playback times are easier to read with large text. Links stand out in both light and dark themes.",
-      "If a search in History or Favorites finds nothing, a message appears above the keyboard. The library no longer asks again after you restore folder access.",
-      "On TV, the selected control is easier to see. You can move through Help one paragraph at a time with the remote."
+      "Try Panorama on your phone or tablet in Settings → Appearance → Skin. Browse books by their covers or switch to a list. Classic remains the default.",
+      "The player can pick up colours from the cover. Choose a colour theme for each skin. STPlayer remembers your choices when you switch.",
+      "Find unfinished books in Listening, search long chapter lists by title or number and jump back 30 seconds from the mini-player.",
+      "Set the sleep timer for 15, 30, 45 or 60 minutes, or until the end of the track. Add bookmarks directly from the page of the book you’re listening to.",
+      "Sort Favorites by Recent to see newly added books first. Fixed an issue where switching tabs or changing a search during a swipe could remove the wrong book from the list."
     ],
     "es": [
-      "Los botones del reproductor están más separados para evitar pulsaciones accidentales. Es más fácil ajustar la velocidad, el tono y el temporizador de apagado en pantallas pequeñas.",
-      "La ayuda ilustrada usa los mismos iconos que la aplicación. En móviles y tabletas puedes abrir o cerrar todas las secciones a la vez. Las secciones abiertas se mantienen al girar la pantalla.",
-      "Los títulos y los tiempos de reproducción se leen mejor con letra grande. Los enlaces destacan más tanto en el tema claro como en el oscuro.",
-      "Si una búsqueda en el historial o en favoritos no da resultados, aparece un aviso sobre el teclado. La biblioteca ya no vuelve a pedir permiso después de recuperar el acceso a una carpeta.",
-      "En el televisor se distingue mejor el control seleccionado. Con el mando puedes recorrer la ayuda párrafo a párrafo."
+      "Prueba Panorama en tu teléfono o tableta desde Ajustes → Apariencia → Diseño. Explora las portadas en la estantería o cambia a la lista. Clásico sigue siendo el diseño predeterminado.",
+      "El reproductor puede adoptar los colores de la portada. Elige un tema para cada diseño. La aplicación recuerda tu elección al cambiar de diseño.",
+      "En «En curso» encontrarás los libros que aún no has terminado. Busca capítulos por título o número en listas largas y retrocede 30 segundos desde el minirreproductor.",
+      "Programa el temporizador para que la reproducción se detenga en 15, 30, 45 o 60 minutos o al final de la pista. Añade marcadores desde la ficha del libro que escuchas.",
+      "Al ordenar Favoritos por «Reciente», los últimos libros añadidos aparecen primero. Corregimos un error que podía quitar otro libro de la lista si cambiabas de pestaña o de búsqueda mientras deslizabas el dedo."
     ],
     "fi": [
-      "Soittimen painikkeiden välissä on enemmän tilaa, jotta et paina väärää painiketta vahingossa. Nopeutta, äänenkorkeutta ja uniajastinta on helpompi säätää pienellä näytöllä.",
-      "Kuvitetussa ohjeessa on samat kuvakkeet kuin sovelluksessa. Puhelimella ja tabletilla voit avata tai sulkea kaikki osiot kerralla. Avoimet osiot pysyvät auki, kun käännät näyttöä.",
-      "Kirjojen nimet ja toistoajat erottuvat paremmin suurella tekstikoolla. Linkit näkyvät selkeämmin sekä vaaleassa että tummassa teemassa.",
-      "Jos haku historiasta tai suosikeista ei tuota tuloksia, näppäimistön yläpuolelle tulee ilmoitus. Kirjasto ei enää pyydä kansion käyttöoikeutta uudelleen, kun olet palauttanut sen.",
-      "Televisiossa valittu toiminto erottuu aiempaa paremmin. Voit selata ohjetta kaukosäätimellä kappale kerrallaan."
+      "Kokeile Panoraamaa puhelimella tai tabletilla kohdassa Asetukset → Ulkoasu → Käyttöliittymän tyyli. Selaa kirjoja hyllyssä tai luettelossa. Perinteinen on yhä oletusvalinta.",
+      "Soitin voi käyttää kirjan kannen värejä. Voit valita kummallekin tyylille oman väriteeman. Valinnat säilyvät, kun vaihdat tyyliä.",
+      "Kesken-välilehdeltä löydät kirjat, joita et ole vielä kuunnellut loppuun. Pitkistä lukuluetteloista voi hakea nimellä tai numerolla. Minisoittimessa voit siirtyä 30 sekuntia taaksepäin.",
+      "Voit asettaa uniajastimen 15, 30, 45 tai 60 minuutiksi tai raidan loppuun. Lisää kirjanmerkkejä suoraan kuuntelemasi kirjan sivulta.",
+      "Kun valitset suosikeissa järjestyksen Viimeaikaiset, viimeksi lisätyt kirjat näkyvät ensin. Korjasimme virheen, joka saattoi poistaa luettelosta väärän kirjan, jos välilehti tai hakusana vaihtui pyyhkäisyn aikana."
     ],
     "fr": [
-      "Les boutons du lecteur sont plus espacés pour éviter les appuis involontaires. La vitesse, la hauteur du son et la minuterie de sommeil sont plus faciles à régler sur les petits écrans.",
-      "L’aide illustrée reprend les icônes de l’application. Sur téléphone et tablette, vous pouvez ouvrir ou fermer toutes les sections à la fois. Les sections ouvertes le restent quand vous faites pivoter l’écran.",
-      "Les titres et les durées de lecture sont plus lisibles en gros caractères. Les liens ressortent mieux dans les thèmes clair et sombre.",
-      "Si une recherche dans l’historique ou les favoris ne donne aucun résultat, un message apparaît au-dessus du clavier. La bibliothèque ne redemande plus l’accès à un dossier une fois l’autorisation rétablie.",
-      "Sur le téléviseur, la commande sélectionnée est plus visible. La télécommande permet de parcourir l’aide paragraphe par paragraphe."
+      "Essayez Panorama sur téléphone ou tablette dans Paramètres → Apparence → Habillage. Parcourez les couvertures sur l’étagère ou passez à la liste. Classique reste sélectionné par défaut.",
+      "Le lecteur peut reprendre les couleurs de la couverture. Choisissez un thème pour chaque habillage. Vos choix sont conservés quand vous passez de l’un à l’autre.",
+      "Retrouvez vos livres à terminer dans « En cours ». Recherchez un chapitre par titre ou numéro dans les longues listes et reculez de 30 secondes depuis le mini-lecteur.",
+      "Réglez la minuterie sur 15, 30, 45 ou 60 minutes ou jusqu’à la fin de la piste. Ajoutez des signets depuis la fiche du livre en cours d’écoute.",
+      "Dans les favoris, le tri « Récent » affiche en tête les derniers livres ajoutés. Nous avons corrigé un problème qui pouvait retirer le mauvais livre de la liste si vous changiez d’onglet ou de recherche pendant un balayage."
     ],
     "ja": [
-      "誤ってタップしにくいように、プレーヤーのボタンの間隔を広げました。小さな画面でも再生速度や音の高さ、スリープタイマーを調整しやすくなりました。",
-      "ヘルプにアプリと同じアイコンを追加しました。スマートフォンやタブレットでは、すべての項目をまとめて開閉できます。画面を回転しても、開いていた項目はそのまま表示されます。",
-      "文字を大きくしても本のタイトルや再生時間が読みやすくなりました。ライトテーマでもダークテーマでもリンクが見つけやすくなりました。",
-      "履歴やお気に入りを検索して該当する本がない場合は、キーボードの上にメッセージが表示されます。フォルダへのアクセスを再度許可した後も、ライブラリで許可を求められる問題を修正しました。",
-      "テレビでは選択中のボタンが見やすくなりました。リモコンでヘルプを段落ごとに読み進められます。"
+      "スマートフォンやタブレットで「設定」→「外観」→「スキン」から「パノラマ」をお試しください。本棚とリストを切り替えられます。初期設定は引き続き「クラシック」です。",
+      "表紙の色をプレーヤーに反映できます。スキンごとに配色テーマを選べるので、切り替えてもそれぞれの設定が残ります。",
+      "聴き終えていない本は「再生中」にまとまります。長い章一覧ではタイトルや番号で検索でき、ミニプレーヤーからは30秒戻せます。",
+      "スリープタイマーは15分、30分、45分、60分、またはトラックの終わりに設定できます。聴いている本の詳細画面からブックマークを追加できます。",
+      "お気に入りを「最近」で並べ替えると、追加したばかりの本が先頭に表示されます。スワイプ中にタブや検索語を変更すると、別の本が一覧から削除されることがある問題を修正しました。"
     ],
     "nl": [
-      "De knoppen van de speler staan verder uit elkaar om onbedoeld tikken te voorkomen. Op kleine schermen stel je de snelheid, toonhoogte en slaaptimer makkelijker in.",
-      "De geïllustreerde hulp gebruikt dezelfde pictogrammen als de app. Op telefoons en tablets kun je alle onderdelen tegelijk in- of uitklappen. Open onderdelen blijven open als je het scherm draait.",
-      "Boektitels en afspeeltijden zijn beter leesbaar bij een groot lettertype. Links vallen meer op in zowel het lichte als het donkere thema.",
-      "Als je zoekopdracht in de geschiedenis of favorieten niets oplevert, verschijnt er een melding boven het toetsenbord. De bibliotheek vraagt niet opnieuw om toegang nadat je de toegang tot een map hebt hersteld.",
-      "Op tv is beter te zien welke knop is geselecteerd. Met de afstandsbediening kun je per alinea door de hulp bladeren."
+      "Probeer Panorama op je telefoon of tablet via Instellingen → Weergave → Skin. Blader door de boekenkast of schakel over naar de lijst. Klassiek blijft de standaard.",
+      "De speler kan de kleuren van de omslag overnemen. Kies voor elke skin een eigen kleurenthema. Je keuze blijft bewaard als je van skin wisselt.",
+      "Onder ‘Bezig’ vind je de boeken die je nog niet uit hebt. Zoek in lange hoofdstuklijsten op titel of nummer en spring vanuit de minispeler 30 seconden terug.",
+      "Stel de slaaptimer in op 15, 30, 45 of 60 minuten of op het einde van het nummer. Voeg bladwijzers toe vanaf de pagina van het boek waar je naar luistert.",
+      "Sorteer Favorieten op ‘Recent’ om de laatst toegevoegde boeken bovenaan te zien. We hebben een fout verholpen waardoor het verkeerde boek uit de lijst kon verdwijnen als je tijdens het vegen van tabblad of zoekopdracht wisselde."
     ],
     "pt": [
-      "Os botões do leitor estão mais afastados para evitar toques acidentais. É mais fácil ajustar a velocidade, a altura do som e o temporizador de sono em ecrãs pequenos.",
-      "A ajuda ilustrada usa os mesmos ícones da aplicação. No telemóvel ou tablet, pode abrir ou fechar todas as secções de uma só vez. As secções abertas mantêm-se abertas ao rodar o ecrã.",
-      "Os títulos dos livros e os tempos de reprodução são mais legíveis com letra grande. As ligações destacam-se nos temas claro e escuro.",
-      "Se uma pesquisa no histórico ou nos favoritos não devolver resultados, aparece um aviso acima do teclado. A biblioteca deixou de pedir autorização após o restabelecimento do acesso a uma pasta.",
-      "Na televisão, é mais fácil identificar o botão selecionado. Pode percorrer a ajuda parágrafo a parágrafo com o comando."
+      "Experimente o Panorama no telemóvel ou tablet em Configurações → Aparência → Estilo da interface. Explore as capas na estante ou mude para a lista. O estilo Clássico continua a ser a opção predefinida.",
+      "O leitor pode usar as cores da capa. Escolha um tema de cores para cada estilo. As suas escolhas ficam guardadas quando muda de estilo.",
+      "Em «Em curso» encontra os livros que ainda não acabou de ouvir. Pesquise capítulos por título ou número em listas longas e recue 30 segundos no minileitor.",
+      "Defina o temporizador para 15, 30, 45 ou 60 minutos ou até ao fim da faixa. Adicione marcadores na página do livro que está a ouvir.",
+      "A opção «Recente» nos Favoritos mostra primeiro os últimos livros adicionados. Corrigimos um erro que podia remover o livro errado da lista ao mudar de separador ou de pesquisa durante o gesto de deslizar."
     ],
     "ru": [
-      "Между кнопками плеера стало больше места, чтобы реже нажимать соседнюю по ошибке. На небольших экранах удобнее настраивать скорость, высоту тона и таймер сна.",
-      "В справке появились такие же значки, как в приложении. На телефонах и планшетах все разделы можно развернуть или свернуть одним нажатием. При повороте экрана открытые разделы остаются открытыми.",
-      "При крупном шрифте названия книг и время воспроизведения легче читать. Ссылки стали заметнее в светлой и тёмной темах.",
-      "Если поиск в «Истории» или «Избранном» ничего не нашёл, над клавиатурой появляется сообщение. После восстановления доступа к папке библиотека больше не запрашивает разрешение повторно.",
-      "На телевизоре лучше видно, какая кнопка выбрана. С помощью пульта можно переходить от абзаца к абзацу в справке."
+      "Попробуйте «Панораму» на телефоне или планшете. Откройте «Настройки» → «Внешний вид» → «Скин». Выбирайте книги по обложкам на полке или переключайтесь на список. По умолчанию остаётся классический скин.",
+      "Плеер может подбирать цвета под обложку книги. Для каждого скина можно выбрать свою цветовую тему. Выбор сохраняется при переключении между скинами.",
+      "На вкладке «Слушаю» собраны книги, которые вы ещё не дослушали. В длинных списках ищите главы по названию или номеру. Из мини-плеера можно вернуться на 30 секунд назад.",
+      "Установите таймер сна на 15, 30, 45 или 60 минут либо до конца трека. Добавляйте закладки прямо со страницы книги, которую слушаете.",
+      "В «Избранном» сортировка «Недавние» теперь учитывает дату добавления книги. Исправили ошибку, из-за которой при смене вкладки или поискового запроса во время смахивания из списка могла исчезнуть другая книга."
     ],
     "sv": [
-      "Mer utrymme mellan spelarens knappar minskar risken för feltryck. Det är enklare att ställa in hastighet, tonhöjd och insomningstimer på små skärmar.",
-      "Den illustrerade hjälpen använder samma ikoner som appen. På mobiler och surfplattor kan du öppna eller stänga alla avsnitt samtidigt. Öppna avsnitt förblir öppna när du roterar skärmen.",
-      "Boktitlar och uppspelningstider är lättare att läsa med stor text. Länkar syns tydligare i både ljust och mörkt tema.",
-      "Om en sökning i historiken eller bland favoriterna inte ger några träffar visas ett meddelande ovanför tangentbordet. Biblioteket ber inte längre om åtkomst till en mapp när du har återställt behörigheten.",
-      "På tv är det lättare att se vilken knapp som är markerad. Med fjärrkontrollen kan du bläddra i hjälpen ett stycke i taget."
+      "Prova Panorama på mobilen eller surfplattan under Inställningar → Utseende → Gränssnittsstil. Bläddra bland omslagen i bokhyllan eller byt till listan. Klassisk är fortfarande standard.",
+      "Spelaren kan använda omslagets färger. Välj ett färgtema för varje stil. Dina val sparas när du byter stil.",
+      "Under Pågående hittar du böcker som du inte har lyssnat klart på. Sök på titel eller nummer i långa kapitellistor och hoppa tillbaka 30 sekunder i minispelaren.",
+      "Ställ in insomningstimern på 15, 30, 45 eller 60 minuter eller till slutet av spåret. Lägg till bokmärken direkt på sidan för boken du lyssnar på.",
+      "Sortera Favoriter efter Senaste för att se de senast tillagda böckerna först. Vi har rättat ett fel som kunde ta bort fel bok ur listan om du bytte flik eller ändrade sökningen medan du svepte."
     ],
     "tr": [
-      "Yanlışlıkla dokunma riskini azaltmak için oynatıcı düğmelerinin arasını açtık. Küçük ekranlarda hızı, ses perdesini ve uyku zamanlayıcısını ayarlamak artık daha kolay.",
-      "Görsel yardımda uygulamadaki simgeler kullanılıyor. Telefon ve tabletlerde tüm bölümleri tek dokunuşla açıp kapatabilirsiniz. Ekranı döndürdüğünüzde açık bölümler kapanmaz.",
-      "Büyük yazı kullanırken kitap adlarını ve oynatma sürelerini okumak kolaylaştı. Bağlantılar hem açık hem de koyu temada daha belirgin.",
-      "Geçmişte veya favorilerde arama sonucu bulunamazsa klavyenin üzerinde bir mesaj görünür. Klasöre erişim iznini geri verdiğinizde kitaplık artık tekrar izin istemez.",
-      "Televizyonda hangi düğmenin seçili olduğu daha net görünüyor. Kumandayla yardım metninde paragraf paragraf ilerleyebilirsiniz."
+      "Telefonunuzda veya tabletinizde Ayarlar → Görünüm → Arayüz stili bölümünden Panorama’yı deneyin. Kitapları rafta kapaklarıyla görebilir veya listeye geçebilirsiniz. Varsayılan stil hâlâ Klasik.",
+      "Oynatıcı, kitap kapağının renklerini kullanabilir. Her stil için ayrı bir renk teması seçebilirsiniz. Stil değiştirdiğinizde seçimleriniz korunur.",
+      "Henüz bitirmediğiniz kitaplar Dinliyorum sekmesinde yer alır. Uzun bölüm listelerinde ada veya numaraya göre arama yapabilir, mini oynatıcıdan 30 saniye geri gidebilirsiniz.",
+      "Uyku zamanlayıcısını 15, 30, 45 veya 60 dakikaya ya da parçanın sonuna ayarlayın. Dinlediğiniz kitabın sayfasından doğrudan yer imi ekleyin.",
+      "Favoriler’de En yeni sıralaması artık son eklediğiniz kitapları başta gösterir. Kaydırma sırasında sekme veya arama değiştiğinde yanlış kitabın listeden kaldırılmasına yol açabilen bir hatayı düzelttik."
     ],
     "zh": [
-      "播放器按钮之间的间距更大，减少了误触。在小屏幕上调整播放速度、音调和睡眠定时器也更方便了。",
-      "图文帮助采用与应用内相同的图标。在手机和平板电脑上，可以一键展开或折叠所有章节。旋转屏幕后，已展开的章节会保持展开。",
-      "使用大号字体时，书名和播放时间更容易阅读。浅色和深色主题中的链接都更醒目。",
-      "在历史记录或收藏中搜索时，如果没有匹配结果，键盘上方会显示提示。恢复文件夹访问权限后，书库不会再重复请求授权。",
-      "在电视上，当前选中的按钮更醒目。使用遥控器可以逐段浏览帮助内容。"
+      "在手机或平板电脑上打开“设置”→“外观”→“皮肤”，试试“全景”。你可以在书架上按封面选书，也可以切换到列表。默认皮肤仍为“经典”。",
+      "播放器可以采用封面的配色。你可以为每种皮肤单独选择颜色主题，切换皮肤时会保留各自的设置。",
+      "在“在听”中可以找到还没听完的书。章节较多时，可以按标题或编号搜索。使用迷你播放器可以快退 30 秒。",
+      "睡眠定时器可设为 15、30、45 或 60 分钟，也可设为在当前音轨结束时停止。你还可以直接在正在收听的图书详情页添加书签。",
+      "按“最近”排序时，收藏列表会优先显示新添加的书。修复了滑动时切换标签页或更改搜索词可能从列表中误移除其他图书的问题。"
     ]
   }
 }
