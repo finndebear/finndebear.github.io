@@ -36,12 +36,12 @@ $runtime
 <a class="skip-link" href="#main">$skip</a>
 <header class="site-header $headerClass wrap">
   <a class="brand" href="$homeUrl" aria-label="STPlayer — $home"><img src="$assets/stplayer-icon.webp" width="36" height="36" alt="">ST<span>Player</span></a>
-  <div class="header-actions"><nav aria-label="$navigation"><a href="$homeUrl#features">$features</a><a href="/stplayer/privacy/?lang=$lang">$privacy</a>$downloadNavigation</nav>
+  <div class="header-actions"><nav aria-label="$navigation"><a href="$homeUrl#features">$features</a>$galleryLink<a href="/stplayer/privacy/?lang=$lang">$privacy</a>$downloadNavigation</nav>
 $stores
 $languagePicker
   <button class="theme-toggle" type="button" data-theme-toggle aria-label="$themeLight" title="$themeLight"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3a9 9 0 1 0 10.5 11Z"/></svg></button></div>
 </header>
 $body
-<footer class="site-footer wrap"><div><a class="brand" href="$homeUrl"><img src="$assets/stplayer-icon.webp" width="32" height="32" alt="">ST<span>Player</span></a><p>Stream Transport Player<br><span><a href="mailto:finndebear@gmail.com">$by</a></span></p></div><div class="footer-links"><a href="$guideUrl">$guide</a><a href="$latestUrl">$releaseDetails</a><a href="/stplayer/privacy/?lang=$lang">$privacy</a><a href="mailto:finndebear@gmail.com">$contact</a></div></footer>
+<footer class="site-footer wrap"><div><a class="brand" href="$homeUrl"><img src="$assets/stplayer-icon.webp" width="32" height="32" alt="">ST<span>Player</span></a><p>Stream Transport Player<br><span><a href="mailto:finndebear@gmail.com">$by</a></span></p></div><div class="footer-links"><a href="$guideUrl">$guide</a><a href="$shotsUrl">$shots</a><a href="$latestUrl">$releaseDetails</a><a href="/stplayer/privacy/?lang=$lang">$privacy</a><a href="mailto:finndebear@gmail.com">$contact</a></div></footer>
 </body>
 </html>

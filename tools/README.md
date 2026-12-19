@@ -77,3 +77,15 @@ The site uses the Portugal and Simplified Chinese variants, matching its languag
 choices. All badges are served locally at a 40 px height; RuStore follows Google
 Play on the Russian download page. Download pages omit the redundant header
 link to themselves; home and guide pages retain the download link.
+
+## Screenshot gallery
+
+The Screenshots tab links to a localised page under `screenshots/` in every
+language. Its labels come from `stplayer/assets/locales.json`. Russian pages
+use the Russian screenshots. All other languages currently use English images.
+For each skin (classic, panorama), language (en, ru) and theme (light, dark,
+twilight), keep eight portrait WebP files in
+`stplayer/assets/shots/<skin>/<language>/<theme>/`. The 1080 × 2400 originals
+open from 504 × 1120 previews with a `-sm` suffix. The page works as ordinary
+image links without JavaScript. The interactive viewer adds skin selection,
+swipes and keyboard navigation. Keep captures free of personal data.

@@ -41,9 +41,39 @@ def runtime_copy(lang):
                 summary=d["translatedSummary"])
 
 
+def gallery(values):
+    """Render accessible, static links so the gallery works without JavaScript."""
+    lang = "ru" if values["lang"] == "ru" else "en"
+    screens = (("player", "nav_player"), ("book", "nav_book"), ("library", "nav_library"),
+               ("settings", "settings_title"), ("search", "tab_search"), ("chapters", "pano_chapters"),
+               ("timer", "sleep_timer"), ("speed", "pano_speed"))
+    for action, label, points in (("previous", "shotsPrev", "15 5 8 12 15 19"),
+                                  ("next", "shotsNext", "9 5 16 12 9 19")):
+        values[action] = (f'<button type="button" class="{action}" aria-label="{values[label]}">'
+                          f'<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="{points}"/></svg></button>')
+    rows = []
+    for skin in ("panorama", "classic"):
+        title = values["shot_skin_" + skin]
+        rows.append(f'<section class="collection" id="{skin}" aria-label="{title}"><h2>{title}</h2>')
+        for theme in ("light", "dark", "twilight"):
+            name = values["shot_theme_" + theme]
+            rows.append(f'<section class="shelf {theme}" aria-label="{name}"><div class="shelf-head">'
+                        f'<h3>{name}</h3><div class="arrows">{values["previous"]}{values["next"]}</div></div>'
+                        '<div class="strip">')
+            for screen, key in screens:
+                src = f'{values["assets"]}/shots/{skin}/{lang}/{theme}/{screen}'
+                label = values["shot_" + key]
+                rows.append(f'<a href="{src}.webp" class="shot" aria-label="{title} · {name} · {label}">'
+                            f'<img src="{src}-sm.webp" alt="{label}" width="504" height="1120" loading="lazy" decoding="async">'
+                            f'<span>{label}</span></a>')
+            rows.append('</div></section>')
+        rows.append('</section>')
+    return '\n'.join(rows)
+
+
 def render_layouts(root):
     templates = {kind: Template((root / ("tools/templates/" + kind + ".html.in")).read_text())
-                 for kind in ("base", "home", "guide", "latest")}
+                 for kind in ("base", "home", "guide", "latest", "screenshots")}
     analytics = (root / "tools/templates/analytics.html.in").read_text()
     release = json.loads((root / "stplayer/assets/latest-release.json").read_text())
     translated = json.loads((root / "stplayer/assets/release-translations.json").read_text())
@@ -56,14 +86,15 @@ def render_layouts(root):
         d = LOCALES[lang]
         if set(d) != set(LOCALES["en"]) or any(not isinstance(v, str) or not v.strip() for v in d.values()):
             raise ValueError("Incomplete locale: " + lang)
-        for kind, suffix in (("home", ""), ("guide", "audiobooks/"), ("latest", "latest/")):
+        for kind, suffix in (("home", ""), ("guide", "audiobooks/"), ("latest", "latest/"), ("screenshots", "screenshots/")):
             base = "/stplayer/" + language_path(lang)
             canonical = BASE + language_path(lang) + suffix
             v = {k: html.escape(value, quote=True) for k, value in d.items()}
             v.update(lang=lang, homeUrl=base, guideUrl=base + "audiobooks/", latestUrl=base + "latest/",
+                     shotsUrl=base + "screenshots/",
                      assets="../" * ((lang != "en") + (kind != "home")) + "assets", canonical=canonical,
-                     pageTitle=v[{"home": "homeTitle", "guide": "guideTitle", "latest": "downloadPageTitle"}[kind]],
-                     pageDescription=v[{"home": "homeDescription", "guide": "guideDescription", "latest": "downloadPageDescription"}[kind]],
+                     pageTitle=(v["shots"] + " · STPlayer · " + v["name"]) if kind == "screenshots" else v[{"home": "homeTitle", "guide": "guideTitle", "latest": "downloadPageTitle"}[kind]],
+                     pageDescription=v["shotsIntro"] if kind == "screenshots" else v[{"home": "homeDescription", "guide": "guideDescription", "latest": "downloadPageDescription"}[kind]],
                      analytics=analytics, ogLocale=regions[lang], headerClass="release-header" if kind == "latest" else "")
             v["alternates"] = "\n".join('<link rel="alternate" hreflang="' + code + '" href="' + BASE + language_path(code) + suffix + '">'
                                          for code in LANGUAGES) + '\n<link rel="alternate" hreflang="x-default" href="' + BASE + suffix + '">'
@@ -80,7 +111,13 @@ def render_layouts(root):
                     v["stores"] += '<a class="rustore-link" href="' + RUSTORE + '"><img src="' + v["assets"] + '/rustore-badge.svg" height="40" alt="RuStore"></a>'
                 v["stores"] += '</div>'
             v["runtime"] = ''
-            if kind != "guide":
+            current = ' aria-current="page"' if kind == "screenshots" else ''
+            v["galleryLink"] = f'<a href="{v["shotsUrl"]}"{current}>{v["shots"]}</a>'
+            if kind == "screenshots":
+                v["shelves"] = gallery(v)
+                v["extraStyles"] = f'<link rel="stylesheet" href="{v["assets"]}/gallery.css">'
+                v["runtime"] = f'<script src="{v["assets"]}/gallery.js" defer></script>'
+            elif kind != "guide":
                 data = runtime_copy(lang)
                 summary = translated["translations"].get(lang)
                 data["translation"] = dict(tag=translated["tag"], bodySha256=translated["bodySha256"],
@@ -309,7 +346,7 @@ def render_site(root, check=False):
         source = re.sub(r'<script id="privacy-copy".*?</script>\n?', '', source, flags=re.S)
         outputs[privacy] = source.replace('</head>', block + '\n</head>')
     for page, source in list(outputs.items()):
-        if "/audiobooks/" in str(page):
+        if page.parent.name in ("audiobooks", "screenshots"):
             metadata = Metadata(source)
             graph = {"@context": "https://schema.org", "@type": "WebPage", "@id": metadata.canonical + "#webpage",
                      "url": metadata.canonical, "description": metadata.description, "isPartOf": {"@id": SITE_ROOT + "#website"},
@@ -324,7 +361,7 @@ def render_site(root, check=False):
         outputs[page] = re.sub(r'(\b(?:src|href)=")((?:\.\./)*assets/[^"?]+)(?:\?[^" ]*)?"', fingerprint, source)
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for lang in LANGUAGES:
-        for suffix in ("", "audiobooks/", "latest/"):
+        for suffix in ("", "audiobooks/", "latest/", "screenshots/"):
             sitemap += '  <url><loc>' + BASE + language_path(lang) + suffix + '</loc></url>\n'
     outputs[root / "sitemap.xml"] = sitemap + '  <url><loc>' + BASE + 'privacy/</loc></url>\n</urlset>\n'
     changed = [page for page, content in outputs.items() if not page.is_file() or page.read_text(encoding="utf-8") != content]

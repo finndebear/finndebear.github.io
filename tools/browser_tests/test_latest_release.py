@@ -7,7 +7,7 @@ from pathlib import Path
 import threading
 import unittest
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 API = 'https://api.github.com/repos/finndebear/finndebear.github.io/releases/latest'
@@ -195,7 +195,7 @@ class LatestReleaseBrowserTest(unittest.TestCase):
         self.addCleanup(context.close)
         for language, text in locales.items():
             prefix = '/stplayer/' + ('' if language == 'en' else language + '/')
-            for suffix in ('', 'audiobooks/', 'latest/'):
+            for suffix in ('', 'audiobooks/', 'latest/', 'screenshots/'):
                 for width in (320, 1280):
                     with self.subTest(language=language, suffix=suffix, width=width):
                         page = context.new_page()
@@ -226,6 +226,42 @@ class LatestReleaseBrowserTest(unittest.TestCase):
                             self.assertIn(text['notesTitle'], page.locator('#notes-heading').text_content())
                             self.assertGreater(page.locator('#release-notes li').count(), 0)
                         page.close()
+
+    def test_gallery_portraits_match_language_skin_theme_and_full_size(self):
+        for lang, width in [('ru', 375), ('en', 1366), ('ja', 768)]:
+            path = '/stplayer/' + ('' if lang == 'en' else lang + '/') + 'screenshots/'
+            with self.subTest(lang=lang):
+                page = self.open(path, width=width)
+                self.assertEqual(1, page.locator(f'header nav:not(.language-options) a[aria-current="page"][href="{path}"]').count())
+                self.assertFalse(page.evaluate('document.documentElement.scrollWidth > innerWidth'))
+                self.assertTrue(page.locator('#panorama').is_visible())
+                for skin in ('classic', 'panorama'):
+                    page.locator(f'.skin-picker a[href="#{skin}"]').click()
+                    rows = page.locator(f'#{skin} .shelf')
+                    self.assertEqual(3, rows.count())
+                    for i, theme in enumerate(('light', 'dark', 'twilight')):
+                        row = rows.nth(i)
+                        self.assertTrue(row.is_visible())
+                        self.assertEqual(8, row.locator('.shot').count())
+                        expected = f"/shots/{skin}/{'ru' if lang == 'ru' else 'en'}/{theme}/"
+                        self.assertTrue(all(expected in url for url in row.locator('.shot').evaluate_all(
+                            '(links) => links.map(a => a.href)')))
+                    first = rows.first
+                    first.locator('.next').click()
+                    expect(first.locator('.previous')).to_be_enabled()
+                    first.locator('.previous').click()
+                    first.locator('.shot').first.click()
+                    image = page.locator('dialog[open] img')
+                    image.evaluate('image => image.decode()')
+                    self.assertEqual(1080, image.evaluate('image => image.naturalWidth'))
+                    self.assertEqual(2400, page.locator('dialog img').evaluate('image => image.naturalHeight'))
+                    page.keyboard.press('ArrowRight')
+                    self.assertIn('book.webp', page.locator('dialog img').get_attribute('src'))
+                    page.locator('dialog .previous').click()
+                    self.assertIn('player.webp', page.locator('dialog img').get_attribute('src'))
+                    page.keyboard.press('Escape')
+                    self.assertFalse(page.locator('dialog').is_visible())
+                page.close()
 
     def test_latest_release_metadata_remains_localized_in_every_language(self):
         locales = json.loads((ROOT / 'stplayer/assets/locales.json').read_text())

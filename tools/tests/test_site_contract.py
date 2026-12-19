@@ -81,7 +81,7 @@ class SiteContractTest(unittest.TestCase):
                         other_page = Page(other.read_text())
                         self.assertEqual(alternates, {a['hreflang']: a['href'] for a in other_page.find('link', rel='alternate')})
                         self.assertEqual(language, other_page.find('html')[0]['lang'])
-        self.assertEqual(37, len(titles))
+        self.assertEqual(49, len(titles))
         self.assertIn('Sitemap: ' + BASE + '/sitemap.xml', (ROOT / 'robots.txt').read_text())
 
     def test_every_local_link_and_image_has_a_destination(self):

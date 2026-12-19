@@ -13,10 +13,10 @@ class IndexNowTest(unittest.TestCase):
     def test_all_canonical_pages_are_in_one_notification(self):
         data = notify_indexnow.payload()
         self.assertEqual('finndebear.github.io', data['host'])
-        self.assertEqual(37, len(data['urlList']))
+        self.assertEqual(49, len(data['urlList']))
         for language in ('en', 'de', 'es', 'fi', 'fr', 'ja', 'nl', 'pt', 'ru', 'sv', 'tr', 'zh'):
             path = '' if language == 'en' else language + '/'
-            for suffix in ('', 'audiobooks/', 'latest/'):
+            for suffix in ('', 'audiobooks/', 'latest/', 'screenshots/'):
                 self.assertIn('https://finndebear.github.io/stplayer/' + path + suffix, data['urlList'])
 
     def test_invalid_key_and_foreign_urls_fail_before_network(self):
