@@ -1,90 +1,138 @@
 {
-  "tag": "0.1.106",
-  "bodySha256": "21267123f746c8a5a66004e44c25c89ddcbbc19f72284c0583d2734cb5134f2b",
+  "tag": "0.1.107",
+  "bodySha256": "fd8580db2d8a8180284b2b6237758535f46594ccea83f8c07791ffd497fbc85f",
   "translations": {
     "de": [
-      "Probiere Panorama unter Einstellungen → Erscheinungsbild → Skin aus. Auf dem Smartphone oder Tablet kannst du zwischen Bücherregal und Liste wechseln. Klassisch bleibt die Voreinstellung.",
-      "Der Player kann die Farben des Covers übernehmen. Für jeden Skin kannst du ein eigenes Farbdesign auswählen. Deine Auswahl bleibt beim Wechsel erhalten.",
-      "Unter „Aktiv“ findest du angefangene Hörbücher. In langen Kapitellisten kannst du nach Titel oder Nummer suchen. Im Miniplayer kannst du 30 Sekunden zurückspringen.",
-      "Stelle den Einschlaftimer auf 15, 30, 45 oder 60 Minuten oder bis zum Ende des Titels. Auf der Buchseite kannst du beim Hören Lesezeichen setzen.",
-      "Bei der Sortierung „Zuletzt“ stehen neu hinzugefügte Favoriten oben. Ein Fehler, durch den beim Wischen nach einem Tab- oder Suchwechsel das falsche Buch entfernt werden konnte, wurde behoben."
+      "Zwei neue dunkle Designs stehen zur Auswahl, Graphite mit dunkelgrauem und AMOLED mit tiefschwarzem Hintergrund.",
+      "Durchsuche die Hilfe nach Stichwörtern, um passende Themen und Anleitungen sofort zu finden.",
+      "Die Hilfe passt sich jetzt dem gewählten Layout und Design an und zeigt die passenden Einstellungen und den Weg dorthin.",
+      "Im Design Twilight wurde der Kontrast der Wiedergabesteuerung, Links und Favoritensymbole erhöht.",
+      "Der Mini-Player passt die Covergröße an, damit auf schmalen Bildschirmen und bei größerer Schrift mehr Platz für Text bleibt.",
+      "Verbesserte Abstände in den Buchkarten von Panorama sorgen dafür, dass der Text innerhalb der abgerundeten Ränder bleibt.",
+      "Die Website und die Versionshinweise sind jetzt in 12 Sprachen verfügbar.",
+      "Bei der Suche in der Hilfe werden passende Abschnitte automatisch aufgeklappt. Mit „Zurück“ beendest du die Suche und kehrst zur vorherigen Leseposition zurück.",
+      "Graphite und AMOLED verwenden feste Hintergrundfarben, die unabhängig vom Buchcover bleiben, auch in Panorama."
     ],
     "en": [
-      "Try Panorama on your phone or tablet in Settings → Appearance → Skin. Browse books by their covers or switch to a list. Classic remains the default.",
-      "The player can pick up colours from the cover. Choose a colour theme for each skin. STPlayer remembers your choices when you switch.",
-      "Find unfinished books in Listening, search long chapter lists by title or number and jump back 30 seconds from the mini-player.",
-      "Set the sleep timer for 15, 30, 45 or 60 minutes, or until the end of the track. Add bookmarks directly from the page of the book you’re listening to.",
-      "Sort Favorites by Recent to see newly added books first. Fixed an issue where switching tabs or changing a search during a swipe could remove the wrong book from the list."
+      "Choose from two new dark themes, Graphite with a dark grey background and AMOLED with a pure black background.",
+      "Search Help by keyword to find relevant topics and instructions instantly.",
+      "Help now adapts to your selected layout and theme, showing the relevant settings and how to find them.",
+      "Improved contrast for playback controls, links and favourite icons in the Twilight theme.",
+      "The mini-player adjusts the cover size to leave more room for text on narrow screens and at larger font sizes.",
+      "Improved spacing in Panorama book cards keeps text within the rounded edges.",
+      "The website and release notes are now available in 12 languages.",
+      "Searching Help automatically expands matching sections. Press Back to exit search and return to your previous reading position.",
+      "Graphite and AMOLED use fixed background colours that do not change with the book cover, even in Panorama."
     ],
     "es": [
-      "Prueba Panorama en tu teléfono o tableta desde Ajustes → Apariencia → Diseño. Explora las portadas en la estantería o cambia a la lista. Clásico sigue siendo el diseño predeterminado.",
-      "El reproductor puede adoptar los colores de la portada. Elige un tema para cada diseño. La aplicación recuerda tu elección al cambiar de diseño.",
-      "En «En curso» encontrarás los libros que aún no has terminado. Busca capítulos por título o número en listas largas y retrocede 30 segundos desde el minirreproductor.",
-      "Programa el temporizador para que la reproducción se detenga en 15, 30, 45 o 60 minutos o al final de la pista. Añade marcadores desde la ficha del libro que escuchas.",
-      "Al ordenar Favoritos por «Reciente», los últimos libros añadidos aparecen primero. Corregimos un error que podía quitar otro libro de la lista si cambiabas de pestaña o de búsqueda mientras deslizabas el dedo."
+      "Elige entre dos nuevos temas oscuros, Graphite con fondo gris oscuro y AMOLED con fondo negro puro.",
+      "Busca por palabras clave en la ayuda para encontrar al instante los temas y las instrucciones que necesitas.",
+      "La ayuda ahora se adapta al diseño y al tema seleccionados y muestra los ajustes correspondientes y cómo acceder a ellos.",
+      "Se ha mejorado el contraste de los controles de reproducción, los enlaces y los iconos de favoritos en el tema Twilight.",
+      "El minirreproductor ajusta el tamaño de la portada para dejar más espacio al texto en pantallas estrechas y con tamaños de letra más grandes.",
+      "Se han mejorado los márgenes de las tarjetas de libros en Panorama para que el texto no sobresalga de los bordes redondeados.",
+      "El sitio web y las notas de la versión ya están disponibles en 12 idiomas.",
+      "La búsqueda en la ayuda despliega automáticamente las secciones que coinciden con la consulta. Pulsa Atrás para salir de la búsqueda y volver al punto donde estabas leyendo.",
+      "Graphite y AMOLED usan colores de fondo fijos que no cambian según la portada del libro, incluso en Panorama."
     ],
     "fi": [
-      "Kokeile Panoraamaa puhelimella tai tabletilla kohdassa Asetukset → Ulkoasu → Käyttöliittymän tyyli. Selaa kirjoja hyllyssä tai luettelossa. Perinteinen on yhä oletusvalinta.",
-      "Soitin voi käyttää kirjan kannen värejä. Voit valita kummallekin tyylille oman väriteeman. Valinnat säilyvät, kun vaihdat tyyliä.",
-      "Kesken-välilehdeltä löydät kirjat, joita et ole vielä kuunnellut loppuun. Pitkistä lukuluetteloista voi hakea nimellä tai numerolla. Minisoittimessa voit siirtyä 30 sekuntia taaksepäin.",
-      "Voit asettaa uniajastimen 15, 30, 45 tai 60 minuutiksi tai raidan loppuun. Lisää kirjanmerkkejä suoraan kuuntelemasi kirjan sivulta.",
-      "Kun valitset suosikeissa järjestyksen Viimeaikaiset, viimeksi lisätyt kirjat näkyvät ensin. Korjasimme virheen, joka saattoi poistaa luettelosta väärän kirjan, jos välilehti tai hakusana vaihtui pyyhkäisyn aikana."
+      "Valittavissa on kaksi uutta tummaa teemaa, Graphite tummanharmaalla taustalla ja AMOLED täysin mustalla taustalla.",
+      "Hae ohjeista avainsanoilla, niin löydät tarvitsemasi aiheet ja toimintaohjeet heti.",
+      "Ohjeet mukautuvat nyt valitsemaasi asetteluun ja teemaan ja näyttävät niitä vastaavat asetukset sekä polut niihin.",
+      "Twilight-teeman toistosäätimien, linkkien ja suosikkikuvakkeiden kontrastia on parannettu.",
+      "Minisoitin säätää kansikuvan kokoa, jotta tekstille jää enemmän tilaa kapeilla näytöillä ja suurta fonttikokoa käytettäessä.",
+      "Panorama-näkymän kirjakorttien välistystä on parannettu, jotta teksti pysyy pyöristettyjen reunojen sisällä.",
+      "Verkkosivusto ja julkaisutiedot ovat nyt saatavilla 12 kielellä.",
+      "Ohjehaku avaa hakua vastaavat osiot automaattisesti. Takaisin-painikkeella voit sulkea haun ja palata ohjeissa aiempaan kohtaan.",
+      "Graphite- ja AMOLED-teemojen taustavärit pysyvät samoina kirjan kansikuvasta riippumatta myös Panorama-näkymässä."
     ],
     "fr": [
-      "Essayez Panorama sur téléphone ou tablette dans Paramètres → Apparence → Habillage. Parcourez les couvertures sur l’étagère ou passez à la liste. Classique reste sélectionné par défaut.",
-      "Le lecteur peut reprendre les couleurs de la couverture. Choisissez un thème pour chaque habillage. Vos choix sont conservés quand vous passez de l’un à l’autre.",
-      "Retrouvez vos livres à terminer dans « En cours ». Recherchez un chapitre par titre ou numéro dans les longues listes et reculez de 30 secondes depuis le mini-lecteur.",
-      "Réglez la minuterie sur 15, 30, 45 ou 60 minutes ou jusqu’à la fin de la piste. Ajoutez des signets depuis la fiche du livre en cours d’écoute.",
-      "Dans les favoris, le tri « Récent » affiche en tête les derniers livres ajoutés. Nous avons corrigé un problème qui pouvait retirer le mauvais livre de la liste si vous changiez d’onglet ou de recherche pendant un balayage."
+      "Deux nouveaux thèmes sombres sont disponibles, Graphite sur fond gris foncé et AMOLED sur fond noir pur.",
+      "Recherchez des mots-clés dans l’aide pour trouver immédiatement les rubriques et les instructions qui vous intéressent.",
+      "L’aide s’adapte désormais à la disposition et au thème choisis et indique les réglages correspondants ainsi que la façon d’y accéder.",
+      "Le contraste des commandes de lecture, des liens et des icônes de favoris a été amélioré dans le thème Twilight.",
+      "Le mini-lecteur ajuste la taille de la couverture pour laisser plus de place au texte sur les écrans étroits et lorsque la taille de police est augmentée.",
+      "Les marges des fiches de livres dans Panorama ont été ajustées pour que le texte ne dépasse pas des bords arrondis.",
+      "Le site web et les notes de version sont désormais disponibles en 12 langues.",
+      "La recherche dans l’aide déplie automatiquement les sections correspondantes. Appuyez sur Retour pour quitter la recherche et reprendre la lecture là où vous en étiez.",
+      "Graphite et AMOLED utilisent des couleurs de fond fixes, indépendantes de la couverture du livre, y compris dans Panorama."
     ],
     "ja": [
-      "スマートフォンやタブレットで「設定」→「外観」→「スキン」から「パノラマ」をお試しください。本棚とリストを切り替えられます。初期設定は引き続き「クラシック」です。",
-      "表紙の色をプレーヤーに反映できます。スキンごとに配色テーマを選べるので、切り替えてもそれぞれの設定が残ります。",
-      "聴き終えていない本は「再生中」にまとまります。長い章一覧ではタイトルや番号で検索でき、ミニプレーヤーからは30秒戻せます。",
-      "スリープタイマーは15分、30分、45分、60分、またはトラックの終わりに設定できます。聴いている本の詳細画面からブックマークを追加できます。",
-      "お気に入りを「最近」で並べ替えると、追加したばかりの本が先頭に表示されます。スワイプ中にタブや検索語を変更すると、別の本が一覧から削除されることがある問題を修正しました。"
+      "ダークグレーの背景のGraphiteと、純黒の背景のAMOLEDの2つの新しいダークテーマを選べるようになりました。",
+      "ヘルプをキーワードで検索して、必要な項目や手順をすぐに見つけられるようになりました。",
+      "選択したレイアウトとテーマに合わせて、ヘルプに該当する設定とその開き方が表示されるようになりました。",
+      "Twilightテーマで再生コントロール、リンク、お気に入りアイコンのコントラストを改善しました。",
+      "画面の幅が狭い場合や文字サイズが大きい場合に、ミニプレーヤーが表紙のサイズを調整して文字の表示スペースを広げます。",
+      "Panoramaの書籍カードの余白を調整し、角の丸い枠から文字がはみ出さないようにしました。",
+      "ウェブサイトとリリースノートが12言語に対応しました。",
+      "ヘルプを検索すると、該当するセクションが自動的に展開されます。「戻る」を押すと検索が終了し、ヘルプの元の位置に戻ります。",
+      "GraphiteとAMOLEDでは、Panoramaでも書籍の表紙に左右されない固定の背景色が使用されます。"
     ],
     "nl": [
-      "Probeer Panorama op je telefoon of tablet via Instellingen → Weergave → Skin. Blader door de boekenkast of schakel over naar de lijst. Klassiek blijft de standaard.",
-      "De speler kan de kleuren van de omslag overnemen. Kies voor elke skin een eigen kleurenthema. Je keuze blijft bewaard als je van skin wisselt.",
-      "Onder ‘Bezig’ vind je de boeken die je nog niet uit hebt. Zoek in lange hoofdstuklijsten op titel of nummer en spring vanuit de minispeler 30 seconden terug.",
-      "Stel de slaaptimer in op 15, 30, 45 of 60 minuten of op het einde van het nummer. Voeg bladwijzers toe vanaf de pagina van het boek waar je naar luistert.",
-      "Sorteer Favorieten op ‘Recent’ om de laatst toegevoegde boeken bovenaan te zien. We hebben een fout verholpen waardoor het verkeerde boek uit de lijst kon verdwijnen als je tijdens het vegen van tabblad of zoekopdracht wisselde."
+      "Kies uit twee nieuwe donkere thema’s, Graphite met een donkergrijze achtergrond en AMOLED met een volledig zwarte achtergrond.",
+      "Zoek in de Help op trefwoord om meteen de juiste onderwerpen en instructies te vinden.",
+      "De Help past zich nu aan de gekozen indeling en het thema aan en toont de bijbehorende instellingen en hoe je die bereikt.",
+      "Het contrast van de afspeelknoppen, links en favorietenpictogrammen is verbeterd in het thema Twilight.",
+      "De minispeler past de grootte van de boekomslag aan om meer ruimte voor tekst te laten op smalle schermen en bij grotere letters.",
+      "De marges van de boekkaarten in Panorama zijn verbeterd zodat de tekst binnen de afgeronde randen blijft.",
+      "De website en de versienotities zijn nu beschikbaar in 12 talen.",
+      "Bij het zoeken in de Help worden overeenkomende secties automatisch uitgeklapt. Druk op Terug om de zoekopdracht te sluiten en terug te keren naar je vorige leespositie.",
+      "Graphite en AMOLED gebruiken vaste achtergrondkleuren die onafhankelijk zijn van de boekomslag, ook in Panorama."
     ],
     "pt": [
-      "Experimente o Panorama no telemóvel ou tablet em Configurações → Aparência → Estilo da interface. Explore as capas na estante ou mude para a lista. O estilo Clássico continua a ser a opção predefinida.",
-      "O leitor pode usar as cores da capa. Escolha um tema de cores para cada estilo. As suas escolhas ficam guardadas quando muda de estilo.",
-      "Em «Em curso» encontra os livros que ainda não acabou de ouvir. Pesquise capítulos por título ou número em listas longas e recue 30 segundos no minileitor.",
-      "Defina o temporizador para 15, 30, 45 ou 60 minutos ou até ao fim da faixa. Adicione marcadores na página do livro que está a ouvir.",
-      "A opção «Recente» nos Favoritos mostra primeiro os últimos livros adicionados. Corrigimos um erro que podia remover o livro errado da lista ao mudar de separador ou de pesquisa durante o gesto de deslizar."
+      "Escolha entre dois novos temas escuros, Graphite com fundo cinzento-escuro e AMOLED com fundo preto puro.",
+      "Pesquise por palavras-chave na Ajuda para encontrar de imediato os tópicos e as instruções de que precisa.",
+      "A Ajuda adapta-se agora à disposição e ao tema selecionados, mostrando as definições correspondentes e como aceder às mesmas.",
+      "Foi melhorado o contraste dos controlos de reprodução, das ligações e dos ícones de favoritos no tema Twilight.",
+      "O minileitor ajusta o tamanho da capa para deixar mais espaço para o texto em ecrãs estreitos e com tamanhos de letra maiores.",
+      "Foram melhoradas as margens dos cartões de livros em Panorama para que o texto não ultrapasse os limites arredondados.",
+      "O site e as notas de versão estão agora disponíveis em 12 idiomas.",
+      "A pesquisa na Ajuda expande automaticamente as secções correspondentes. Prima Voltar para sair da pesquisa e regressar ao ponto onde estava a ler.",
+      "Graphite e AMOLED utilizam cores de fundo fixas que não variam consoante a capa do livro, mesmo em Panorama."
     ],
     "ru": [
-      "Попробуйте «Панораму» на телефоне или планшете. Откройте «Настройки» → «Внешний вид» → «Скин». Выбирайте книги по обложкам на полке или переключайтесь на список. По умолчанию остаётся классический скин.",
-      "Плеер может подбирать цвета под обложку книги. Для каждого скина можно выбрать свою цветовую тему. Выбор сохраняется при переключении между скинами.",
-      "На вкладке «Слушаю» собраны книги, которые вы ещё не дослушали. В длинных списках ищите главы по названию или номеру. Из мини-плеера можно вернуться на 30 секунд назад.",
-      "Установите таймер сна на 15, 30, 45 или 60 минут либо до конца трека. Добавляйте закладки прямо со страницы книги, которую слушаете.",
-      "В «Избранном» сортировка «Недавние» теперь учитывает дату добавления книги. Исправили ошибку, из-за которой при смене вкладки или поискового запроса во время смахивания из списка могла исчезнуть другая книга."
+      "Добавлены две тёмные темы оформления — Graphite и AMOLED с тёмно-серым и полностью чёрным фоном соответственно.",
+      "В справке появился поиск по ключевым словам для быстрого доступа к нужным разделам и инструкциям.",
+      "Справка теперь учитывает выбранный интерфейс и тему оформления, показывая соответствующие настройки и пути к ним.",
+      "В теме Twilight повышена контрастность элементов управления воспроизведением, ссылок и значков избранного.",
+      "Мини-плеер автоматически подстраивает размер обложки, оставляя больше места для текста на узких экранах и при увеличенном шрифте.",
+      "В интерфейсе Panorama улучшены отступы в карточках книг, чтобы текст не выходил за скруглённые края.",
+      "Сайт и описания обновлений теперь доступны на 12 языках.",
+      "При поиске в справке подходящие разделы раскрываются автоматически. Кнопка «Назад» закрывает поиск и возвращает к прежнему месту в справке.",
+      "В темах Graphite и AMOLED используется фиксированный фон, цвет которого не зависит от обложки книги, в том числе в интерфейсе Panorama."
     ],
     "sv": [
-      "Prova Panorama på mobilen eller surfplattan under Inställningar → Utseende → Gränssnittsstil. Bläddra bland omslagen i bokhyllan eller byt till listan. Klassisk är fortfarande standard.",
-      "Spelaren kan använda omslagets färger. Välj ett färgtema för varje stil. Dina val sparas när du byter stil.",
-      "Under Pågående hittar du böcker som du inte har lyssnat klart på. Sök på titel eller nummer i långa kapitellistor och hoppa tillbaka 30 sekunder i minispelaren.",
-      "Ställ in insomningstimern på 15, 30, 45 eller 60 minuter eller till slutet av spåret. Lägg till bokmärken direkt på sidan för boken du lyssnar på.",
-      "Sortera Favoriter efter Senaste för att se de senast tillagda böckerna först. Vi har rättat ett fel som kunde ta bort fel bok ur listan om du bytte flik eller ändrade sökningen medan du svepte."
+      "Välj mellan två nya mörka teman, Graphite med mörkgrå bakgrund och AMOLED med helt svart bakgrund.",
+      "Sök med nyckelord i hjälpen för att snabbt hitta relevanta avsnitt och instruktioner.",
+      "Hjälpen anpassas nu efter vald layout och valt tema och visar relevanta inställningar och hur du hittar dem.",
+      "Kontrasten för uppspelningskontroller, länkar och favoritikoner har förbättrats i temat Twilight.",
+      "Minispelaren anpassar omslagets storlek för att ge mer plats åt text på smala skärmar och vid större textstorlekar.",
+      "Marginalerna i bokkorten i Panorama har justerats så att texten håller sig innanför de rundade kanterna.",
+      "Webbplatsen och versionsinformationen finns nu på 12 språk.",
+      "När du söker i hjälpen fälls matchande avsnitt ut automatiskt. Tryck på Tillbaka för att avsluta sökningen och återgå till där du läste tidigare.",
+      "Graphite och AMOLED har fasta bakgrundsfärger som inte påverkas av bokomslaget, även i Panorama."
     ],
     "tr": [
-      "Telefonunuzda veya tabletinizde Ayarlar → Görünüm → Arayüz stili bölümünden Panorama’yı deneyin. Kitapları rafta kapaklarıyla görebilir veya listeye geçebilirsiniz. Varsayılan stil hâlâ Klasik.",
-      "Oynatıcı, kitap kapağının renklerini kullanabilir. Her stil için ayrı bir renk teması seçebilirsiniz. Stil değiştirdiğinizde seçimleriniz korunur.",
-      "Henüz bitirmediğiniz kitaplar Dinliyorum sekmesinde yer alır. Uzun bölüm listelerinde ada veya numaraya göre arama yapabilir, mini oynatıcıdan 30 saniye geri gidebilirsiniz.",
-      "Uyku zamanlayıcısını 15, 30, 45 veya 60 dakikaya ya da parçanın sonuna ayarlayın. Dinlediğiniz kitabın sayfasından doğrudan yer imi ekleyin.",
-      "Favoriler’de En yeni sıralaması artık son eklediğiniz kitapları başta gösterir. Kaydırma sırasında sekme veya arama değiştiğinde yanlış kitabın listeden kaldırılmasına yol açabilen bir hatayı düzelttik."
+      "İki yeni koyu tema arasından seçim yapabilirsiniz. Graphite koyu gri, AMOLED ise tamamen siyah bir arka plana sahiptir.",
+      "İlgili konuları ve talimatları anında bulmak için Yardım'da anahtar kelimelerle arama yapabilirsiniz.",
+      "Yardım artık seçtiğiniz düzene ve temaya uyum sağlayarak ilgili ayarları ve bu ayarlara nasıl ulaşacağınızı gösterir.",
+      "Twilight temasında oynatma kontrollerinin, bağlantıların ve favori simgelerinin kontrastı artırıldı.",
+      "Mini oynatıcı, dar ekranlarda ve büyük yazı tipi boyutlarında metne daha fazla yer açmak için kapak boyutunu ayarlar.",
+      "Panorama'daki kitap kartlarının iç boşlukları, metnin yuvarlatılmış kenarların dışına taşmaması için düzenlendi.",
+      "Web sitesi ve sürüm notları artık 12 dilde sunuluyor.",
+      "Yardım'da arama yaptığınızda eşleşen bölümler otomatik olarak genişletilir. Aramadan çıkıp kaldığınız yere dönmek için Geri düğmesine basın.",
+      "Graphite ve AMOLED temalarında Panorama dahil tüm düzenlerde kitap kapağına göre değişmeyen sabit arka plan renkleri kullanılır."
     ],
     "zh": [
-      "在手机或平板电脑上打开“设置”→“外观”→“皮肤”，试试“全景”。你可以在书架上按封面选书，也可以切换到列表。默认皮肤仍为“经典”。",
-      "播放器可以采用封面的配色。你可以为每种皮肤单独选择颜色主题，切换皮肤时会保留各自的设置。",
-      "在“在听”中可以找到还没听完的书。章节较多时，可以按标题或编号搜索。使用迷你播放器可以快退 30 秒。",
-      "睡眠定时器可设为 15、30、45 或 60 分钟，也可设为在当前音轨结束时停止。你还可以直接在正在收听的图书详情页添加书签。",
-      "按“最近”排序时，收藏列表会优先显示新添加的书。修复了滑动时切换标签页或更改搜索词可能从列表中误移除其他图书的问题。"
+      "新增两款深色主题，Graphite 采用深灰色背景，AMOLED 采用纯黑色背景。",
+      "现在可以在帮助中按关键词搜索，快速找到相关主题和操作说明。",
+      "帮助内容现在会根据所选布局和主题进行调整，显示相应的设置及其访问路径。",
+      "提高了 Twilight 主题中播放控件、链接和收藏图标的对比度。",
+      "迷你播放器会自动调整封面大小，在窄屏或使用较大字号时为文字留出更多空间。",
+      "优化了 Panorama 布局中书籍卡片的内边距，避免文字超出圆角边框。",
+      "网站和更新说明现已支持 12 种语言。",
+      "在帮助中搜索时，匹配的章节会自动展开。按返回键即可退出搜索并回到之前的阅读位置。",
+      "Graphite 和 AMOLED 主题采用固定背景色，不随书籍封面变化，在 Panorama 布局中也是如此。"
     ]
   }
 }
