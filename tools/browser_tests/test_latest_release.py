@@ -228,6 +228,8 @@ class LatestReleaseBrowserTest(unittest.TestCase):
                         page.close()
 
     def test_gallery_portraits_match_language_skin_theme_and_full_size(self):
+        locales = json.loads((ROOT / 'stplayer/assets/locales.json').read_text())
+        themes = ('light', 'dark', 'twilight', 'graphite', 'amoled')
         for lang, width in [('ru', 375), ('en', 1366), ('ja', 768)]:
             path = '/stplayer/' + ('' if lang == 'en' else lang + '/') + 'screenshots/'
             with self.subTest(lang=lang):
@@ -238,29 +240,29 @@ class LatestReleaseBrowserTest(unittest.TestCase):
                 for skin in ('classic', 'panorama'):
                     page.locator(f'.skin-picker a[href="#{skin}"]').click()
                     rows = page.locator(f'#{skin} .shelf')
-                    self.assertEqual(3, rows.count())
-                    for i, theme in enumerate(('light', 'dark', 'twilight')):
+                    self.assertEqual(len(themes), rows.count())
+                    for i, theme in enumerate(themes):
                         row = rows.nth(i)
                         self.assertTrue(row.is_visible())
+                        self.assertEqual(locales[lang]['shot_theme_' + theme], row.locator('h3').inner_text())
                         self.assertEqual(8, row.locator('.shot').count())
                         expected = f"/shots/{skin}/{'ru' if lang == 'ru' else 'en'}/{theme}/"
                         self.assertTrue(all(expected in url for url in row.locator('.shot').evaluate_all(
                             '(links) => links.map(a => a.href)')))
-                    first = rows.first
-                    first.locator('.next').click()
-                    expect(first.locator('.previous')).to_be_enabled()
-                    first.locator('.previous').click()
-                    first.locator('.shot').first.click()
-                    image = page.locator('dialog[open] img')
-                    image.evaluate('image => image.decode()')
-                    self.assertEqual(1080, image.evaluate('image => image.naturalWidth'))
-                    self.assertEqual(2400, page.locator('dialog img').evaluate('image => image.naturalHeight'))
-                    page.keyboard.press('ArrowRight')
-                    self.assertIn('book.webp', page.locator('dialog img').get_attribute('src'))
-                    page.locator('dialog .previous').click()
-                    self.assertIn('player.webp', page.locator('dialog img').get_attribute('src'))
-                    page.keyboard.press('Escape')
-                    self.assertFalse(page.locator('dialog').is_visible())
+                        row.locator('.next').click()
+                        expect(row.locator('.previous')).to_be_enabled()
+                        row.locator('.previous').click()
+                        row.locator('.shot').first.click()
+                        image = page.locator('dialog[open] img')
+                        image.evaluate('image => image.decode()')
+                        self.assertEqual(1080, image.evaluate('image => image.naturalWidth'))
+                        self.assertEqual(2400, page.locator('dialog img').evaluate('image => image.naturalHeight'))
+                        page.keyboard.press('ArrowRight')
+                        self.assertIn('book.webp', page.locator('dialog img').get_attribute('src'))
+                        page.locator('dialog .previous').click()
+                        self.assertIn('player.webp', page.locator('dialog img').get_attribute('src'))
+                        page.keyboard.press('Escape')
+                        self.assertFalse(page.locator('dialog').is_visible())
                 page.close()
 
     def test_latest_release_metadata_remains_localized_in_every_language(self):

@@ -55,7 +55,7 @@ def gallery(values):
     for skin in ("panorama", "classic"):
         title = values["shot_skin_" + skin]
         rows.append(f'<section class="collection" id="{skin}" aria-label="{title}"><h2>{title}</h2>')
-        for theme in ("light", "dark", "twilight"):
+        for theme in ("light", "dark", "twilight", "graphite", "amoled"):
             name = values["shot_theme_" + theme]
             rows.append(f'<section class="shelf {theme}" aria-label="{name}"><div class="shelf-head">'
                         f'<h3>{name}</h3><div class="arrows">{values["previous"]}{values["next"]}</div></div>'

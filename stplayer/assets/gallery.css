@@ -11,11 +11,15 @@
 .shelf { --tone: #f1b859; --wash: 239 174 76; position: relative; border-radius: 24px; padding: 18px 0 16px; margin: 0 0 28px; background: radial-gradient(ellipse at 12% 0, rgb(var(--wash) / .12), transparent 62%), var(--surface); border: 1px solid var(--line); }
 .shelf.dark { --tone: #8d7dee; --wash: 133 119 231; }
 .shelf.twilight { --tone: #31b5ae; --wash: 44 185 171; }
+.shelf.graphite { --tone: #94a3b8; --wash: 130 147 170; }
+.shelf.amoled { --tone: #9585cc; --wash: 28 24 40; }
 .shelf-head { display: flex; align-items: center; justify-content: space-between; padding-inline: 26px; gap: 10px; margin-bottom: 8px; }
 .shelf h3 { display: flex; align-items: center; gap: 13px; font-size: 22px; font-weight: 620; margin: 0; }
 .shelf h3::before { content:""; width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg,#fff 10%,#ffe8ac 46%,#eca530 85%); box-shadow: inset 0 0 0 1px #70400030; }
 .dark h3::before { background: radial-gradient(circle at 75% 22%, #1c203b 50%, #b4a0fc 53%, #7867c2 90%); }
 .twilight h3::before { background: linear-gradient(to bottom,#ffcc95,#f5956b 46%, #308f92 49%, #124b4e); }
+.graphite h3::before { background: linear-gradient(135deg, #707682, #363941 55%, #1c1d21); }
+.amoled h3::before { background: #000; box-shadow: inset 0 0 0 1px #797582; }
 .arrows { display: none; gap: 8px; }
 .interactive .arrows { display: flex; }
 .gallery button { background: var(--surface); color: var(--text); border: 1px solid var(--border-strong); border-radius: 50%; display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; padding: 0; }
