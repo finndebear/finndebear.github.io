@@ -1,30 +1,36 @@
-# Static website maintenance
+# Building the STPlayer website
 
-Edit `tools/templates/*.html.in` and `stplayer/assets/locales.json` in this
-repository’s `docs/` directory. The public GitHub Pages repository is a generated
-snapshot; edits to generated HTML are replaced on the next render/publication.
-The site has English, German, Spanish, Finnish, French, Japanese, Dutch,
-Portuguese, Russian, Swedish and Turkish translations, plus Simplified Chinese.
-All 12 languages have static home, guide and download pages, with reciprocal
-language links and a generated sitemap. English retains `/stplayer/`; other
-languages use `/stplayer/<code>/`. The existing privacy page supports all 12 via
-`?lang=<code>`; its policy text remains at its original owner.
+Run the commands below from the repository root, next to `stplayer/`. In the publishing checkout, change into `docs/` first. The same renderer runs in both layouts.
 
-From the directory containing `stplayer/` (`docs/` in this checkout, or the root
-of the public snapshot), run:
+| Change | Source |
+| --- | --- |
+| Shared HTML and page structure | [templates](templates/) |
+| Interface text and language names | [locales.json](../stplayer/assets/locales.json) |
+| Download links and summaries | [release snapshot](../stplayer/assets/latest-release.json) and [translations](../stplayer/assets/release-translations.json) |
+| Static page generation and validation | [render_site.py](render_site.py) |
+| Browser release lookup | [site.js](../stplayer/assets/site.js) |
+
+The public repository receives a generated snapshot. A durable change belongs in the publishing source. Editing a rendered page alone will lose the change on the next render.
+
+English uses `/stplayer/`. German, Spanish, Finnish, French, Japanese, Dutch, Portuguese, Russian, Swedish, Turkish and Simplified Chinese use `/stplayer/<code>/`. Each locale has home, guide, gallery and download pages. The privacy page selects the language with `?lang=<code>`.
+
+## Local checks
 
 ```sh
-python3 tools/render_site.py
-python3 tools/render_site.py --check
-PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools/tests -v
-PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools/browser_tests -v
+python3 -B tools/render_site.py --check
+python3 -B -m unittest discover -s tools/tests -v
+python3 -B -m unittest discover -s tools/browser_tests -v
 ```
+
+To regenerate after editing the inputs, run `python3 -B tools/render_site.py` and repeat the checks. Serve the root with `python3 -m http.server 8765 --bind 127.0.0.1` and visit [the local home page](http://127.0.0.1:8765/stplayer/).
 
 Browser tests require Python Playwright and its Chromium browser. They serve real
 local files and intercept GitHub release responses, including failures. Coverage
 includes all languages, mobile and desktop layout, theme controls, language
 navigation, new releases, APK-only releases, stable aliases, unsafe responses,
 JavaScript-disabled fallback and privacy-page navigation.
+
+## Release data and fallback
 
 `stplayer/assets/latest-release.json` is the verified public-release snapshot.
 The renderer updates downloads, localized captions, release notes, application
@@ -56,6 +62,8 @@ Portuguese from Portugal). No external fonts or UI framework are required.
 Publication remains a separate step. The mirror publisher exports only tracked
 public files, writes metadata after asset verification and runs the renderer.
 Local previews and test results do not establish deployment or search ranking.
+
+## Search and store badges
 
 After publishing new or changed pages, notify IndexNow participants (including
 Bing and Yandex) once for the entire generated sitemap:
